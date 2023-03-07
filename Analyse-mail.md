@@ -6,7 +6,7 @@ L’entreprise souhaite:
 
 - fournir une adresse mail à chacun de ses employés, au format nom.prenom@woodytoys.be.
 
-- garder ses adresses mail génériques comme :
+- garder ses adresses mail génériques:
 
      - contact@woodytoys.be, redirigée chez la secrétaire
      - b2b@woodytoys.be, redirigée sur les commerciaux
@@ -17,13 +17,23 @@ mais aussi en déplacement ou à domicile.
 
 ## Identification des besoins techniques découlant de l'étape précédente
 
+3 protocoles seront utilisés pour le bon fonctionnement du service:
 
+- SMTP, envoi/réception des mails
+- POP3/IMAP, acheminement des mails
+- POP3/IMAP, Récupération des mails par le destinataire 
 
 ## Identification des choix architecturaux à poser :
 
 ### Discussion des alternatives possibles
 
+- SMTP:
 
+     - 
+
+- POP3/IMAP: 
+
+     - 
 
 ### Justification du choix posé
 
@@ -56,6 +66,10 @@ mais aussi en déplacement ou à domicile.
 
 
 ## Sources
+
+Serveurs de messagerie: https://doc.ubuntu-fr.org/serveurs_messagerie#:~:text=L%27installation%20d%27un%20serveur,ou%20IMAP%20pour%20la%20réception.
+
+Créer un serveur de courriel: https://doc.ubuntu-fr.org/serveur_mail_avec_postfix_et_courier-imap
 
 
                       
