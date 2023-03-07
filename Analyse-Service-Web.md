@@ -3,12 +3,40 @@
 * Un serveur web qui hébergera un site vitrine pour la présentation de l'entreprise "_**Woodytoys**_" et des produits de celle-ci.
 * Un server web qui hébergera un site de vente en ligne résevé aux revendeurs et un site de gestion interne.
 ## Choix du logiciel
-### Descriptions des solutions possibles
-* Apache : Basé sur une architecture orientée sur les **processus**
-* Nginx : Basé sur un algorithme de traitement qui repose sur les **événements**
+### Descriptions des solutions possibles [[1](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[2](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[3](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[4](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie)]
+* [Apache](https://httpd.apache.org/) : Basé sur une architecture orientée sur les **processus**
+> * Avantage: Hébergement mutualisé
+> * Inconvénient: Consommation élevé de mémoire serveur
+* [Nginx](https://docs.nginx.com/): Basé sur un algorithme de traitement qui repose sur les **événements**
+> * Avantage: Traitement élevé pour un très gros trafic.
+> * Inconvénient: Ne peut pas servir du contenu dynamique sans extension. 
 
 ### Comparaison
-Logiciels| Gratuit| Rapidité Statique| Traitement dynamique | Choix
------|-----|------|------|----- 
-Apache| V| Rapide| V| V 
-Nginx| V| Plus rapide| X| X
+Logiciels| Gratuit| Documentation| Sécurité
+-----|-----|------|-----
+Apache| V|  Très documenté |V
+Nginx| V| Documenté |V
+
+### Choix et justification
+Nous allons utiliser Apache. C'est un serveur Web qui permet un déploiement de sites statiques et de sites dynamiques.
+Contrairement à Nginx qui lui permet un déploiement de sites statiques mais au niveau dynamique, il a besoin d'une extension.
+
+Comme les sites B2B et interne sont ne PHP/MySQL. Apache sera beaucoup plus facile à configurer que Nginx car il ne sait pas gérer seul ce type de sites.
+
+Les serveurs Apache sont modulable, donc plus flexible et peuvent s'adapter plus efficacement lors d'une personnalisation du serveur. 
+
+
+
+
+
+
+
+## Bibliographie
+[1] https://www.hostinger.fr/tutoriels/apache-vs-nginx
+
+[2] https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread
+
+[3] https://en.wikipedia.org/wiki/Comparison_of_web_server_software
+
+[4] https://serverguy.com/comparison/apache-vs-nginx/#:%7E:text=The%20main%20difference%20between%20Apache,multiple%20requests%20within%20one%20thread
+
