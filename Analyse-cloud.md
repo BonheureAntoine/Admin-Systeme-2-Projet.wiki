@@ -29,16 +29,31 @@ Les CaaS avec un réseau virtuel est le choix posé.
 * BONUS : gratuit pour etudiant
 
 ## Identification des solutions possibles
-* Azure Container Instances + Azure virtual network
+* Azure Container Instances
 * Amazon Elastic Container Service
 * Google Cloud Services
 
 ## Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
-| Solution | Docker | Connexion Sécuriser | prix | green | BONUS |
-|---|---|---|---|---|---|
-| - | - | - | - | - | - |
-| - | - | - | - | - | - | 
-
+| Solution | Docker | Connexion Sécuriser | prix/mois | green | BONUS |
+|---|---|---|---|---|---|---|
+| ACI | - | - | - | - | - | 180,000 vCPU seconds, 360,000 GiB seconds, 2 Million |
+| ECS | - | - | - | - | - | 
+| GCS | - | - | - | - | - | 
+<table>
+  <tr>
+    <td>Solution</td>
+    <td>Docker</td>
+    <td>Connexion Sécuriser</td>
+    <td colspan="3">Prix/mois</td>
+    <td>green</td>
+    <td colspan="3">BONUS</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 ## Présentation du choix et justification de la solution sélectionnée
 # Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 # Bibliographie
