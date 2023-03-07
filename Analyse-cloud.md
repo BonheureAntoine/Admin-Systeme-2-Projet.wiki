@@ -1,7 +1,20 @@
-# Identification des besoins fonctionnels pour l'hébergement des containers
-# Identification des besoins techniques découlant de l'étape précédente
+# Identification des besoins
+
+* Héberger en ligne ses services informatiques
+* Accéder sécurement à distance à ses containers
+* Avoir un système facile à migrer
 # Identification des choix architecturaux à poser :
 ## Discussion des alternatives possibles
+## VPS:
+
+Une VPS entend de mettre en place soi meme l'infrastucture logiciel au niveau de la machine virtuel, cela entend aussi le maintien de cette infrastructure et de l'aspect sécurité interne.
+
+Ceci permet évidemment aussi un plus grand niveau de controle sur l'infrastructure. Le fait que cela se repose sur une machine virtuel veux aussi dire que cela reste facile de remigrer les systemes a une machine sur site.
+
+## CaaS:
+
+Les CaaS ou container as a service sont des containers héberger sur cloud mise a disposition par un fournisseur. Celui ci prend donc en charge la mise en place ainsi que la gestion de l'infrastructure (serveur, réseau, stockage et orchestration). Le fournisseur prend aussi en charge le maintient de la sécurité et les patchs.
+
 ## Justification du choix posé
 ## Traduction du choix d'architecture en schéma réseau
 # Choix des solutions d'hébergement
@@ -11,3 +24,8 @@
 ## Présentation du choix et justification de la solution sélectionnée
 # Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 # Bibliographie
+## Prompts chatgpt
+* What is the best way to host a docker container network online 
+* Tell me about container as a service
+* Can I setup a container network with amazon ecs
+* Give me a list of pros and cons of using CaaS vs VPS for hosting a docker network
