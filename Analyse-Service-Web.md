@@ -25,6 +25,10 @@ Comme les sites B2B et interne sont ne PHP/MySQL. Apache sera beaucoup plus faci
 
 Les serveurs Apache sont modulable, donc plus flexible et peuvent s'adapter plus efficacement lors d'une personnalisation du serveur. 
 
+## Schéma d'architecture
+### Schéma et description
+
+### Choix et justification
 
 
 
