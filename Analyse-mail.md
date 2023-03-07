@@ -19,7 +19,7 @@ mais aussi en déplacement ou à domicile.
 
 3 protocoles seront utilisés pour le bon fonctionnement du service:
 
-- SMTP, envoi/réception des mails
+- SMTP, envoi des mails
 - POP3/IMAP, acheminement des mails
 - POP3/IMAP, Récupération des mails par le destinataire 
 
