@@ -63,6 +63,8 @@ SMTP:
 
          - peut poser des soucis performance
 
+         - protocole SMTP uniquement
+
 _Postfix sera la solution utilisée_
 
 POP3/IMAP: 
@@ -75,29 +77,47 @@ POP3/IMAP:
 
          - gratuit
 
+         - open source
 
+         - axé sur la sécurité
+
+         - léger
+
+         - rapide 
+
+         - facile à mettre en place
 
      - contre:
 
-         zzz
+         - protocole POP3/IMAP uniquement
 
 - courier
 
      - Pour:
     
-         zzz
+         - permet le transfert entre LAN interne et internet
+
+         - open source
+
+         - gratuit
 
      - contre:
 
-         zzz
+         - peut de documentation
+
+         - peu d'utilisateurs
+
+_Dovecot sera la solution utilisée_
 
 ### Justification du choix posé
 
+Les mots d'ordre de nos choix ont surtout été facilité d'implémentation et gratuité.
 
+Nos choix se sont porté sur postfix pour le protocole SMTP et Dovecot pour les protocoles POP3 et IMAP. Ces deux servers software sont gratuit, open source, relativement simple à implémenter et surtout très utilisé. La documentation sera donc plus facile d'accès.
 
 ### Traduction du choix d'architecture en schéma réseau
 
-
+![Schéma mail V2](https://user-images.githubusercontent.com/93404848/223738446-1002e949-dbf5-45c5-97a2-7dc0f0fd7a41.png)
 
 ## Choix des solutions logicielles
 
