@@ -129,15 +129,15 @@ Les employés doivent pouvoir consulter leur courrier électronique et en envoye
 
 **Outlook:**
 
-Outlook est un logiciel de la suite Microsoft Office qui permet la gestion de mail et d'un carnet d'adresses complet, la gestion de tâches, de votre temps et la consulter les disponibilités des autres en vue de caler un rendez-vous.** Ce service est payant.**
+Outlook est un logiciel de la suite Microsoft Office qui permet la gestion de mail et d'un carnet d'adresses complet, la gestion de tâches, de votre temps et la consulter les disponibilités des autres en vue de caler un rendez-vous. **Ce service est payant**.
 
 **Mailbird:**
 
-Mailbird est une application de messagerie Windows qui s'intègre aux applications de tâches, de calendrier, de messagerie et d'appels vidéo les plus utilisées. Elle unifie toutes les communications en une application de bureau. Mailbird permet une facilité dans la gestion de plusieurs comptes de messagerie en un seul endroit.** Ce service est payant.**
+Mailbird est une application de messagerie Windows qui s'intègre aux applications de tâches, de calendrier, de messagerie et d'appels vidéo les plus utilisées. Elle unifie toutes les communications en une application de bureau. Mailbird permet une facilité dans la gestion de plusieurs comptes de messagerie en un seul endroit. **Ce service est payant**.
 
 **Thunderbird:**
 
-Mozilla Thunderbird est un client de messagerie libre, distribué gratuitement. Consacré à l'origine au courrier électronique, aux groupes de discussion et aux flux RSS, il s'est au fil du temps équipé de fonctionnalités supplémentaires tels qu'agenda, de gestionnaire de tâches et de messagerie instantanée. L'ajout d'extensions est possible. Thunderbird est portable sur la plupart des systèmes d'exploitation.** Ce service est gratuit.**
+Mozilla Thunderbird est un client de messagerie libre, distribué gratuitement. Consacré à l'origine au courrier électronique, aux groupes de discussion et aux flux RSS, il s'est au fil du temps équipé de fonctionnalités supplémentaires tels qu'agenda, de gestionnaire de tâches et de messagerie instantanée. L'ajout d'extensions est possible. Thunderbird est portable sur la plupart des systèmes d'exploitation.**Ce service est gratuit**.
 
 ### Présentation du choix et justification de la solution sélectionnée
 
@@ -145,7 +145,7 @@ Nous utiliserons Thunderbird de par sa gratuité et la possibilité de customisa
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration
 
-Nous utiliserons donc **Postfix ** comme SMTP et **Dovecot** comme POP,IMAP pour les mêmes raison; la facilité d'implémentation grâce notamment au fait qu'il soient très connus et donc facile de se documenter. Notre solution logiciel se tourne vers **Thunderbird** car il sera aisé de le paramétrer en accord avec les besoins du client. 
+Nous utiliserons donc **Postfix** comme SMTP et **Dovecot** comme POP,IMAP pour les mêmes raison; la facilité d'implémentation grâce notamment au fait qu'il soient très connus et donc facile de se documenter. Notre solution logiciel se tourne vers **Thunderbird** car il sera aisé de le paramétrer en accord avec les besoins du client. 
 
 Tous les choix fait ont prit en compte un coût moindre; nous avons visé les solutions open source et **gratuite**. 
 
