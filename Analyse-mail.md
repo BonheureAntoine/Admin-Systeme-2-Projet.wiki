@@ -27,13 +27,69 @@ mais aussi en déplacement ou à domicile.
 
 ### Discussion des alternatives possibles
 
-- SMTP:
+SMTP:
 
-     - 
+- Axigen
 
-- POP3/IMAP: 
+     - Pour:
+    
+         - fonctionnalités de collaboration 
 
-     - 
+         - supporte SMTP, IMAP et POP3
+
+         - contient un antivirus et un Antispam
+
+     - contre:
+
+         - L'option gratuite ne permet que 5 utilisateurs
+
+         - L'option payante coute plus de 400€
+
+- Postfix
+
+     - Pour:
+    
+         - très utilisé
+
+         - gratuit
+
+         - protection contre spybots et malwares
+
+         - compatible avec beaucoup de POP3/IMAP différents
+
+     - contre:
+
+         - peut poser des soucis si trafic élevé
+
+         - peut poser des soucis performance
+
+_Postfix sera la solution utilisée_
+
+POP3/IMAP: 
+
+- dovecot
+
+     - Pour:
+    
+         - très utilisé
+
+         - gratuit
+
+
+
+     - contre:
+
+         zzz
+
+- courier
+
+     - Pour:
+    
+         zzz
+
+     - contre:
+
+         zzz
 
 ### Justification du choix posé
 
@@ -71,7 +127,15 @@ Serveurs de messagerie: https://doc.ubuntu-fr.org/serveurs_messagerie#:~:text=L%
 
 Créer un serveur de courriel: https://doc.ubuntu-fr.org/serveur_mail_avec_postfix_et_courier-imap
 
+List of mail server software: https://en.wikipedia.org/wiki/List_of_mail_server_software
 
+Axigen: https://en.wikipedia.org/wiki/Axigen
+
+Postfix (software): https://en.wikipedia.org/wiki/Postfix_(software)
+
+Courier Mail Server: https://en.wikipedia.org/wiki/Courier_Mail_Server
+
+Dovecot: https://en.wikipedia.org/wiki/Dovecot_(software)
                       
 ***
 
