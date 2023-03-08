@@ -123,23 +123,31 @@ Nos choix se sont porté sur postfix pour le protocole SMTP et Dovecot pour les 
 
 ### Détermination des critères de choix en regard de la demande du client
 
-
+Les employés doivent pouvoir consulter leur courrier électronique et en envoyer à l’aide d’un client mail **classique**.
 
 ### Identification des solutions possibles
 
+**Outlook:**
 
+Outlook est un logiciel de la suite Microsoft Office qui permet la gestion de mail et d'un carnet d'adresses complet, la gestion de tâches, de votre temps et la consulter les disponibilités des autres en vue de caler un rendez-vous.** Ce service est payant.**
 
-### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
+**Mailbird:**
 
+Mailbird est une application de messagerie Windows qui s'intègre aux applications de tâches, de calendrier, de messagerie et d'appels vidéo les plus utilisées. Elle unifie toutes les communications en une application de bureau. Mailbird permet une facilité dans la gestion de plusieurs comptes de messagerie en un seul endroit.** Ce service est payant.**
 
+**Thunderbird:**
+
+Mozilla Thunderbird est un client de messagerie libre, distribué gratuitement. Consacré à l'origine au courrier électronique, aux groupes de discussion et aux flux RSS, il s'est au fil du temps équipé de fonctionnalités supplémentaires tels qu'agenda, de gestionnaire de tâches et de messagerie instantanée. L'ajout d'extensions est possible. Thunderbird est portable sur la plupart des systèmes d'exploitation.** Ce service est gratuit.**
 
 ### Présentation du choix et justification de la solution sélectionnée
 
-
+Nous utiliserons Thunderbird de par sa gratuité et la possibilité de customisation, ce qui donne au logiciel tout ce qu'il faut pour l'entreprise Woodytoys.
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration
 
+Nous utiliserons donc **Postfix ** comme SMTP et **Dovecot** comme POP,IMAP pour les mêmes raison; la facilité d'implémentation grâce notamment au fait qu'il soient très connus et donc facile de se documenter. Notre solution logiciel se tourne vers **Thunderbird** car il sera aisé de le paramétrer en accord avec les besoins du client. 
 
+Tous les choix fait ont prit en compte un coût moindre; nous avons visé les solutions open source et **gratuite**. 
 
 ## Sources
 
@@ -156,6 +164,12 @@ Postfix (software): https://en.wikipedia.org/wiki/Postfix_(software)
 Courier Mail Server: https://en.wikipedia.org/wiki/Courier_Mail_Server
 
 Dovecot: https://en.wikipedia.org/wiki/Dovecot_(software)
+
+Thunderbird: https://www.thunderbird.net/en-US/
+
+mailbird: https://www.getmailbird.com
+
+Outlook: https://cours-informatique-gratuit.fr/dictionnaire/office-outlook/#:~:text=Outlook%20est%20un%20logiciel%20de,tâches%20et%20de%20votre%20temps.
                       
 ***
 
