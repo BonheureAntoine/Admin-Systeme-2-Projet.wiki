@@ -11,7 +11,7 @@
 > * Avantage: Traitement élevé pour un très gros trafic.
 > * Inconvénient: Ne peut pas servir du contenu dynamique sans extension. 
 * [Lighttpd](https://redmine.lighttpd.net/projects/lighttpd/wiki#Description): Basé sur le technologie C ( des sockets pour générer les connexions réseaux)
-> * Avantage: Web sécurisé, rapide, conforme et très flexible
+> * Avantage: Web sécurisé, rapide, conforme et très flexible. Il est un très bon serveur pour les sites à très haute perfomances.
 > * Inconvénient: Plus difficile à configurer qu'apache et nginx
 
 ### Comparaison
@@ -25,6 +25,7 @@ Lighttpd | V | Peu documenter |V|V|V|  V
 ### Choix et justification
 Nous allons utiliser Apache. C'est un serveur Web qui permet un déploiement de sites statiques et de sites dynamiques.
 Contrairement à Nginx qui lui permet un déploiement de sites statiques mais au niveau dynamique, il a besoin d'une extension.
+Lighttpd est trop peu documenter et plus difficile à configurer. Il y a tres peu de module sur ce service et ce serait beaucoup trop complexe à configurer pour l'ensemble du projet.
 
 Comme les sites B2B et interne sont ne PHP/MySQL. Apache sera beaucoup plus facile à configurer que Nginx car il ne sait pas gérer seul ce type de sites.
 
