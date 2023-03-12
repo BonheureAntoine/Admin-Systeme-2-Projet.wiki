@@ -12,10 +12,12 @@
 > * Inconvénient: Ne peut pas servir du contenu dynamique sans extension. 
 
 ### Comparaison
-Logiciels| Gratuit| Documentation| Sécurité
------|-----|------|-----
-Apache| V|  Très documenté |V
-Nginx| V| Documenté |V
+Logiciels| gratuit ? | Documentation | vitesse site static | vitesse site dynamic | traitement contenu dynamic (natif) ? | ssl ?
+-- | -- | -- | -- | -- | --
+Apache | V | Très documenter |10770 req/s | 108 req/s  | V | V
+Nginx | V | Documenter |20232 req/s  | 108 req/s  | X | V 
+Lighttpd | V | Peu documenter |/ | /|/|  V 
+
 
 ### Choix et justification
 Nous allons utiliser Apache. C'est un serveur Web qui permet un déploiement de sites statiques et de sites dynamiques.
@@ -42,5 +44,7 @@ Les serveurs Apache sont modulable, donc plus flexible et peuvent s'adapter plus
 
 [3] https://en.wikipedia.org/wiki/Comparison_of_web_server_software
 
-[4] https://serverguy.com/comparison/apache-vs-nginx/#:%7E:text=The%20main%20difference%20between%20Apache,multiple%20requests%20within%20one%20thread
+[4] https://serverguy.com/comparison/apache-vs-nginx/#:%7E:text=The%20main%20difference%20between%20Apache,multiple%20requests%20within%20one%20thre
+
+[5] https://linuxhint.com/setup-ssl-lighttpd/
 
