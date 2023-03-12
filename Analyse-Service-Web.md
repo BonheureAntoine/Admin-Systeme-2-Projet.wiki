@@ -10,13 +10,16 @@
 * [Nginx](https://docs.nginx.com/): Basé sur un algorithme de traitement qui repose sur les **événements**
 > * Avantage: Traitement élevé pour un très gros trafic.
 > * Inconvénient: Ne peut pas servir du contenu dynamique sans extension. 
+* [Lighttpd](https://redmine.lighttpd.net/projects/lighttpd/wiki#Description): Basé sur le technologie C ( des sockets pour générer les connexions réseaux)
+> * Avantage: Web sécurisé, rapide, conforme et très flexible
+> * Inconvénient: Plus difficile à configurer qu'apache et nginx
 
 ### Comparaison
 Logiciels| gratuit ? | Documentation | vitesse site static | vitesse site dynamic | traitement contenu dynamic (natif) ? | ssl ?
--- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | --
 Apache | V | Très documenter |10770 req/s | 108 req/s  | V | V
 Nginx | V | Documenter |20232 req/s  | 108 req/s  | X | V 
-Lighttpd | V | Peu documenter |/ | /|/|  V 
+Lighttpd | V | Peu documenter |V|V|V|  V 
 
 
 ### Choix et justification
