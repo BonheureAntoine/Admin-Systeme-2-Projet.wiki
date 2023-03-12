@@ -12,7 +12,7 @@
 > * Inconvénient: Ne peut pas servir du contenu dynamique sans extension. 
 * [Lighttpd](https://redmine.lighttpd.net/projects/lighttpd/wiki#Description): Basé sur le technologie C ( des sockets pour générer les connexions réseaux)
 > * Avantage: Web sécurisé, rapide, conforme et très flexible. Il est un très bon serveur pour les sites à très haute perfomances.
-> * Inconvénient: Plus difficile à configurer qu'apache et nginx
+> * Inconvénient: Plus difficile à configurer qu'apache et nginx à cause de peu de modules ajoutable.
 
 ### Comparaison
 Logiciels| gratuit ? | Documentation | vitesse site static | vitesse site dynamic | traitement contenu dynamic (natif) ? | ssl ?
