@@ -2,6 +2,10 @@
 ## Besoins techniques
 * Un serveur web qui hébergera un site vitrine pour la présentation de l'entreprise "_**Woodytoys**_" et des produits de celle-ci.
 * Un server web qui hébergera un site de vente en ligne résevé aux revendeurs et un site de gestion interne.
+
+"La vente des produits s’effectue uniquement en B2B (revendeurs). L’entreprise dispose d’un portail Web public présentant ses produits (www.woodytoys.be), d’un site de vente en ligne réservé aux revendeurs (b2b.woodytoys.be), et d’un site de gestion interne (ERP). Le code source de ces trois sites est préexistant, il s’agit d’un site statique en HTML/CSS pour le site vitrine, et de sites dynamiques en PHP/MySQL pour le site b2b et l’intranet. Ces deux
+derniers sont alimentés par une base de données commune."
+
 ## Choix du logiciel
 ### Descriptions des solutions possibles [[1](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[2](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[3](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[4](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[5](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie)]
 * [Apache](https://httpd.apache.org/) : Basé sur une architecture orientée sur les **processus**
