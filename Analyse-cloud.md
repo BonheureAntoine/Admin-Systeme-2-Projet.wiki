@@ -17,8 +17,10 @@ Les CaaS ou container as a service sont des containers héberger sur cloud mise 
 
 ## Justification du choix posé
 
-Les CaaS avec un réseau virtuel est le choix posé. 
+Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastructure ainsi que la securite par la platforme ainsi que l'évolutivité des ressources utilise font de lui le bon choix.
 ## Traduction du choix d'architecture en schéma réseau
+![image](https://user-images.githubusercontent.com/116933854/224796272-bce66b87-e629-4982-92d4-5ecca0907756.png)
+
 # Choix des solutions d'hébergement
 ## Détermination des critères de choix en regard des besoins'
 * suporte docker
@@ -26,7 +28,7 @@ Les CaaS avec un réseau virtuel est le choix posé.
 * permet une gestion des réseaux
 * prix
 * green
-* BONUS : gratuit pour etudiant
+* BONUS : credit gratuit par mois
 
 ## Identification des solutions possibles
 * Azure Container Instances
@@ -34,26 +36,38 @@ Les CaaS avec un réseau virtuel est le choix posé.
 * Google Cloud Services
 
 ## Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
-| Solution | Docker | Connexion Sécuriser | prix/mois | green | BONUS |
-|---|---|---|---|---|---|---|
-| ACI | - | - | - | - | - | 180,000 vCPU seconds, 360,000 GiB seconds, 2 Million |
-| ECS | - | - | - | - | - | 
-| GCS | - | - | - | - | - | 
+
 <table>
   <tr>
-    <td>Solution</td>
-    <td>Docker</td>
-    <td>Connexion Sécuriser</td>
+    <td rowspan="2">Solution</td>
+    <td rowspan="2">Docker</td>
+    <td rowspan="2">Connexion Sécuriser</td>
+    <td rowspan="2">green</td>
     <td colspan="3">Prix/mois</td>
-    <td>green</td>
     <td colspan="3">BONUS</td>
   </tr>
   <tr>
+    <td>vcpu price/second</td>
+    <td>data price</td>
+    <td>price per request</td>
+    <td>vcpu seconds</td>
+    <td>GiB seconds</td>
+    <td>requests</td>
+  </tr>
+  <tr>
+    <td>ACI</td>
     <td></td>
     <td></td>
     <td></td>
+    <td>vcpu price/second</td>
+    <td>data price</td>
+    <td>price per request</td>
+    <td>180,000</td>
+    <td>360,000</td>
+    <td>2 Million</td>
   </tr>
 </table>
+
 ## Présentation du choix et justification de la solution sélectionnée
 # Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 # Bibliographie
@@ -62,3 +76,5 @@ Les CaaS avec un réseau virtuel est le choix posé.
 * Tell me about container as a service
 * Can I setup a container network with amazon ecs
 * Give me a list of pros and cons of using CaaS vs VPS for hosting a docker network
+## Sources
+1. https://azure.microsoft.com/en-us/pricing/details/container-instances/
