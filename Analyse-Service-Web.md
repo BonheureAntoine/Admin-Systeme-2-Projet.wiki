@@ -37,7 +37,10 @@ Les serveurs Apache sont modulable, donc plus flexible et peuvent s'adapter plus
 [1] Roua K , Mar 09, 2023, NGINX vs Apache – Choisir le Meilleur Serveur Web en 2023,
 https://www.hostinger.fr/tutoriels/apache-vs-nginx
 
-[2] https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread
+[2] Jacques Tremblay, Mis à jours 5 mai 2020, Comparatif Apache vs Nginx: Lequel est meilleur ?,
+
+
+https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread
 
 [3] https://en.wikipedia.org/wiki/Comparison_of_web_server_software
 
