@@ -38,15 +38,14 @@ Les serveurs Apache sont modulable, donc plus flexible et peuvent s'adapter plus
 https://www.hostinger.fr/tutoriels/apache-vs-nginx
 
 [2] Jacques Tremblay, Mis à jours 5 mai 2020, Comparatif Apache vs Nginx: Lequel est meilleur ?,
-
-
 https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread
 
-[3] https://en.wikipedia.org/wiki/Comparison_of_web_server_software
+[3] Wikipédia, This page was last edited on 10 February 2023, at 21:26 (UTC), Comparison of web server software https://en.wikipedia.org/wiki/Comparison_of_web_server_software
 
-[4] https://serverguy.com/comparison/apache-vs-nginx/#:%7E:text=The%20main%20difference%20between%20Apache,multiple%20requests%20within%20one%20thre
+[4] Kavya Bali
+, September 7 2022, Apache Vs NGINX – Which Is The Best Web Server for You?, https://serverguy.com/comparison/apache-vs-nginx/#:%7E:text=The%20main%20difference%20between%20Apache,multiple%20requests%20within%20one%20thre
 
-[5] https://linuxhint.com/setup-ssl-lighttpd/
+[5] John Otieno, 2022, Setup SSL Lighttpd,https://linuxhint.com/setup-ssl-lighttpd/
 
-[6] https://redmine.lighttpd.net/projects/lighttpd/wiki#Description
+[6] Mis à jour par gstrauss, 10 février 2023, Welcome to Lighttpd, https://redmine.lighttpd.net/projects/lighttpd/wiki#Description
 
