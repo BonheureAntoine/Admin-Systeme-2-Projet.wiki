@@ -5,7 +5,7 @@ _"La vente des produits s’effectue uniquement en B2B (revendeurs). L’entrepr
 * Un server web qui hébergera un site de vente en ligne réservé aux revendeurs et un site de gestion interne.
 * Une base de données en MySQL.
 ## Choix du logiciel
-### Descriptions des solutions possibles [[1](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[2](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[3](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[4](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[5](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie)]
+### Descriptions des solutions possibles [[1](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[2](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[3](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[4](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[5](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[6](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie)]
 * [Apache](https://httpd.apache.org/) : Basé sur une architecture orientée sur les **processus**
 > * Avantage: Hébergement mutualisé
 > * Inconvénient: Consommation élevé de mémoire serveur
@@ -43,4 +43,6 @@ Les serveurs Apache sont modulable, donc plus flexible et peuvent s'adapter plus
 [4] https://serverguy.com/comparison/apache-vs-nginx/#:%7E:text=The%20main%20difference%20between%20Apache,multiple%20requests%20within%20one%20thre
 
 [5] https://linuxhint.com/setup-ssl-lighttpd/
+
+[6] https://redmine.lighttpd.net/projects/lighttpd/wiki#Description
 
