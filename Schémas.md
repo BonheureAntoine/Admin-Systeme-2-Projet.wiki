@@ -6,12 +6,12 @@
 ## Description du schéma de l'ensemble du réseaux
 Notre schéma est divisé en 2 parties:
  - La zone de l'entreprise des éléments physique et elle est divisé en 2:
-	>-Partie Hangar/Atelier qui est dans un batiment
-	>-Partie Administrative qui est dans un autre batiment
+	>* Partie Hangar/Atelier qui est dans un batiment
+	>* Partie Administrative qui est dans un autre batiment
  - La zone du cloud qui est composé d'éléments logiques et elle est divisé en 3 :
-	>-Trusted zone : zone protégé ou sera mis les élements interne à l'entreprise
-	>-DMZ (demilitarized zone): zone ouvert au public
-	>-Database zone: zone où toutes les databases seront reprises
+	>* Trusted zone : zone protégé ou sera mis les élements interne à l'entreprise
+	>* DMZ (demilitarized zone): zone ouvert au public
+	>* Database zone: zone où toutes les databases seront reprises
 
 La zone de l'entreprise
 La partie Hangar/Atelier est grande et peut avoir beaucoup de éléments qui ont besoin d'une ip donc nous avons concacré un réseaux pour une grande partie. S'il faut agrandir le réseaux, il sera pret à acceuillir d'autre appareil.
