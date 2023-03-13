@@ -34,7 +34,8 @@ Comme les sites B2B et interne sont ne PHP/MySQL. Apache sera beaucoup plus faci
 Les serveurs Apache sont modulable, donc plus flexible et peuvent s'adapter plus efficacement lors d'une personnalisation du serveur. 
 
 ## Bibliographie
-[1] https://www.hostinger.fr/tutoriels/apache-vs-nginx
+[1] Roua K , Mar 09, 2023, NGINX vs Apache – Choisir le Meilleur Serveur Web en 2023,
+https://www.hostinger.fr/tutoriels/apache-vs-nginx
 
 [2] https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread
 
