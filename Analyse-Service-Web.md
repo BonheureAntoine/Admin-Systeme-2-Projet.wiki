@@ -6,22 +6,22 @@ _"La vente des produits s’effectue uniquement en B2B (revendeurs). L’entrepr
 * Une base de données en MySQL.
 ## Choix du logiciel
 ### Descriptions des solutions possibles [[1](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[2](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[3](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[4](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[5](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie),[6](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web/_edit#bibliographie)]
-* [Apache](https://httpd.apache.org/) : Basé sur une architecture orientée sur les **processus**
+* [Apache](https://httpd.apache.org/) : Basé sur une architecture orientée sur les **processus**. L'objectif d'Apache est de fournir un serveur sécurisé et efficace. Il est extensible et fournit des service HTTP avec les normes courantes. Il est le plus populaire des serveurs web utilisés.
 > * Avantage: Hébergement mutualisé
 > * Inconvénient: Consommation élevé de mémoire serveur
-* [Nginx](https://docs.nginx.com/): Basé sur un algorithme de traitement qui repose sur les **événements**
+* [Nginx](https://docs.nginx.com/): Basé sur un algorithme de traitement qui repose sur les **événements**. L'objectif d'Nginx est de fournir un serveur web sécurisé à haute performance. Il est le deuxième serveur web le plus utilisé.
 > * Avantage: Traitement élevé pour un très gros trafic.
 > * Inconvénient: Ne peut pas servir du contenu dynamique sans extension. 
-* [Lighttpd](https://redmine.lighttpd.net/projects/lighttpd/wiki#Description): Basé sur le technologie C ( des sockets pour générer les connexions réseaux)
+* [Lighttpd](https://redmine.lighttpd.net/projects/lighttpd/wiki#Description): Basé sur le technologie C ( des sockets pour générer les connexions réseaux). L'objectif de lighttpd est d'offrir un serveur web optimisé pour les environnements à haute vitesse tout en restant sécuriser et flexible.
 > * Avantage: Web sécurisé, rapide, conforme et très flexible. Il est un très bon serveur pour les sites à très haute perfomances.
 > * Inconvénient: Plus difficile à configurer qu'apache et nginx à cause de peu de modules ajoutable.
 
 ### Comparaison
-Logiciels| gratuit ? | Documentation | vitesse site static | vitesse site dynamic | traitement contenu dynamic (natif) ? | ssl ?
+Logiciels| Opensource | Documentation | vitesse site static | vitesse site dynamic | traitement contenu dynamic (natif) | ssl ?
 -- | -- | -- | -- | -- | -- | --
-Apache | V | Très documenter |10770 req/s | 108 req/s  | V | V
-Nginx | V | Documenter |20232 req/s  | 108 req/s  | X | V 
-Lighttpd | V | Peu documenter |V|V|V|  V 
+Apache | V | Très documenté |10770 req/s | 108 req/s  | V | V
+Nginx | V | Documenté |20232 req/s  | 108 req/s  | X | V 
+Lighttpd | V | Peu documenté |V|V|V|  V 
 
 
 ### Choix et justification
@@ -49,3 +49,5 @@ https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20pri
 
 [6] Mis à jour par gstrauss, 10 février 2023, Welcome to Lighttpd, https://redmine.lighttpd.net/projects/lighttpd/wiki#Description
 
+[7]Kinta, Dernière mise à jour : 11 février 2022, Qu’est-ce que Nginx ? Qu’est-ce que c’est et comment ça marche
+https://kinsta.com/fr/base-de-connaissances/qu-est-ce-que-nginx/
