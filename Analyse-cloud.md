@@ -31,9 +31,9 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
 * BONUS : credit gratuit par mois
 
 ## Identification des solutions possibles
-* Azure Container Instances
-* Amazon Elastic Container Service
-* Google Cloud Services
+* Azure Container Instances (ACI)
+* Amazon Elastic Container Service (ECS)
+* Google Cloud Services (GCS)
 
 ## Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
@@ -42,6 +42,7 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
     <td rowspan="2">Solution</td>
     <td rowspan="2">Docker</td>
     <td rowspan="2">Connexion Sécuriser</td>
+    <td rowspan="2">Gestion Reseau</td>
     <td rowspan="2">green</td>
     <td colspan="3">Prix/mois</td>
     <td colspan="3">BONUS</td>
@@ -59,12 +60,39 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
     <td></td>
     <td></td>
     <td></td>
-    <td>vcpu price/second</td>
-    <td>data price</td>
-    <td>price per request</td>
-    <td>180,000</td>
-    <td>360,000</td>
-    <td>2 Million</td>
+    <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[2]</a></sup></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>180,000<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[1]</a></sup></td>
+    <td>360,000<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[1]</a></sup></td>
+    <td>2 Million<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[1]</a></sup></td>
+  </tr>
+  <tr>
+    <td>ECS</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[4]</a></sup></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>GCS</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[3]</a></sup></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
@@ -72,9 +100,14 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
 # Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 # Bibliographie
 ## Prompts chatgpt
+
+a^b
 * What is the best way to host a docker container network online 
 * Tell me about container as a service
 * Can I setup a container network with amazon ecs
 * Give me a list of pros and cons of using CaaS vs VPS for hosting a docker network
 ## Sources
 1. https://azure.microsoft.com/en-us/pricing/details/container-instances/
+2. https://azure.microsoft.com/en-us/explore/global-infrastructure/sustainability/#carbon-benefits
+3. https://sustainability.google/
+4. https://sustainability.aboutamazon.com/
