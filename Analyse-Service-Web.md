@@ -23,6 +23,14 @@ Apache | V | Très documenté |10770 req/s | 108 req/s  | V | V
 Nginx | V | Documenté |20232 req/s  | 108 req/s  | X | V 
 Lighttpd | V | Peu documenté |V|V|V|  V 
 
+Logiciel|Apache|Nginx|Lighttpd
+--|--|--|--
+Opensource|V|V|V
+Documentation|Très documenté | Documenté |Peu documenté
+Vitesse site statique| 10770 req/s |20232 req/s  | V
+Vitesse site dynamique|  108 req/s  | 108 req/s  |V
+SSL | V |V|V
+traitement contenu dynamic (natif)| V | X (Externalise le traitement du contenu dynamique)| V
 
 ### Choix et justification
 Nous allons utiliser Apache. C'est un serveur Web qui permet un déploiement de sites statiques et de sites dynamiques.
