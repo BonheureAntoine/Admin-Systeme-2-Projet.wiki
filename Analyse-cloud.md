@@ -57,9 +57,9 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
   </tr>
   <tr>
     <td>ACI</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[8]</td>
+    <td>vnet<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[5]</td>
+    <td>vnet<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[5]</td>
     <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[2]</a></sup></td>
     <td></td>
     <td></td>
@@ -70,9 +70,9 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
   </tr>
   <tr>
     <td>ECS</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[9]</td>
+    <td>vpc<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[6]</td>
+    <td>vpc<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[6]</td>
     <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[4]</a></sup></td>
     <td></td>
     <td></td>
@@ -83,9 +83,9 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
   </tr>
   <tr>
     <td>GCS</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[10]</td>
+    <td>vpc<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[7]</td>
+    <td>vpc<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[7]</td>
     <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[3]</a></sup></td>
     <td></td>
     <td></td>
@@ -97,11 +97,11 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
 </table>
 
 ## Présentation du choix et justification de la solution sélectionnée
+Le choix fait est ACI. Les trois choix présenter ci dessus se ressemble fortement, ils on tous les memes capacités technique en ce qui concerne un projet de cet envergure. Cela va de même pour les crédits gratuit, nous ne pensons pas les dépasser dans le cadre du prototypage du service et meme en deployement en vue du fait que c'est une petite entreprise qui fonctionne en b2b et que le traffic que recevra l'entreprise ne sera pas énorme. Ce qui le départage des autres est le fait que l'un des membres du groupe de dévelopement a déja travailler avec l'environnement azure ce qui permettra d'avancer plus vite et de couter moins cher au client.
 # Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
+La solution finale comprendra deux grande partie: la partie onprem et la partie cloud. Pour la partie onprem, ou on premises, il y a deux lieux physiques qui ont chacun leur sous réseaux. Chaque lieux aura un portail au vNet Azure par lequel passera tout le traffic internet. Les services héberger sur cloud feront partie du même réseau virtuel ce qui permetra l'accès facile et sécuriser.
 # Bibliographie
 ## Prompts chatgpt
-
-a^b
 * What is the best way to host a docker container network online 
 * Tell me about container as a service
 * Can I setup a container network with amazon ecs
@@ -111,3 +111,9 @@ a^b
 2. https://azure.microsoft.com/en-us/explore/global-infrastructure/sustainability/#carbon-benefits
 3. https://sustainability.google/
 4. https://sustainability.aboutamazon.com/
+5. https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview
+6. https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html
+7. https://cloud.google.com/vpc/docs/vpc
+8. https://docs.docker.com/cloud/aci-integration/
+9. https://docs.docker.com/cloud/ecs-integration/
+10. https://towardsdatascience.com/how-to-deploy-docker-containers-to-the-cloud-b4d89b2c6c31
