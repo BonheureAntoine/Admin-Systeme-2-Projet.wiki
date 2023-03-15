@@ -44,13 +44,12 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
     <td rowspan="2">Connexion Sécuriser</td>
     <td rowspan="2">Gestion Reseau</td>
     <td rowspan="2">green</td>
-    <td colspan="3">Prix/mois</td>
+    <td colspan="2">Prix/heure</td>
     <td colspan="3">BONUS</td>
   </tr>
   <tr>
     <td>vcpu price/second</td>
     <td>data price</td>
-    <td>price per request</td>
     <td>vcpu seconds</td>
     <td>GiB seconds</td>
     <td>requests</td>
@@ -61,9 +60,8 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
     <td>vnet<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[5]</td>
     <td>vnet<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[5]</td>
     <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[2]</a></sup></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>€0.00506 per GB<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[1]</a></sup></td>
+    <td>€0.04611 per vCPU<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[1]</a></sup></td>
     <td>180,000<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[1]</a></sup></td>
     <td>360,000<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[1]</a></sup></td>
     <td>2 Million<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[1]</a></sup></td>
@@ -79,7 +77,6 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
   </tr>
   <tr>
     <td>GCS</td>
@@ -87,7 +84,6 @@ Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastruct
     <td>vpc<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[7]</td>
     <td>vpc<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[7]</td>
     <td>yes<sup><a href="https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud/#sources">[3]</a></sup></td>
-    <td></td>
     <td></td>
     <td></td>
     <td></td>
