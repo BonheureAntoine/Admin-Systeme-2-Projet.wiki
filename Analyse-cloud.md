@@ -7,9 +7,12 @@
 ## Discussion des alternatives possibles
 ## VPS:
 
-Une VPS entend de mettre en place soi meme l'infrastucture logiciel au niveau de la machine virtuel, cela entend aussi le maintien de cette infrastructure et de l'aspect sécurité interne.
+Selon google<sup>1</sup> :
+Un VPS, ou serveur privé virtuel, est une machine virtuelle qui fournit des ressources de serveur virtualisées sur un serveur physique partagé avec d'autres utilisateurs. Avec l'hébergement VPS, vous bénéficiez d'un espace serveur dédié avec une quantité réservée de ressources, ce qui vous offre plus de possibilités de contrôle et de personnalisation qu'un hébergement partagé. 
 
-Ceci permet évidemment aussi un plus grand niveau de controle sur l'infrastructure. Le fait que cela se repose sur une machine virtuel veux aussi dire que cela reste facile de remigrer les systemes a une machine sur site.
+## VM <sup>2</sup>:
+
+Une VM ou machine virtuel ressemble a un VPS. La difference est que la machine virtuelle a une isolation plus complete que le vps. Le systeme d'operation du systeme hote etant partager sur un vps il peut y avoir des echanges entre utilisateur. Une autre difference est que les vms sont mieux departager au niveau des ressources alloues. Si un vps sur un serveur a besoin de toute les ressources il essaieras de les prendre et sera limiter par la machine physique. Une VM a un cpu virtuel qui lui est allouer et il n'utilisera que ses ressources a lui, qui peuvent en plus etre partager par plusieurs machine physique.
 
 ## CaaS:
 
@@ -103,6 +106,9 @@ La solution finale comprendra deux grande partie: la partie onprem et la partie 
 * Can I setup a container network with amazon ecs
 * Give me a list of pros and cons of using CaaS vs VPS for hosting a docker network
 ## Sources
+1. Qu'est-CE Qu'un serveur Privé Virtuel (VPS) ? &nbsp;|&nbsp; google&nbsp;cloud &nbsp;|&nbsp; google cloud. In: Google. https://cloud.google.com/learn/what-is-a-virtual-private-server?hl=fr. Accessed 17 Mar 2023 
+2. May R (2017) Enterprise hosting virtual private servers vs VMware Virtual Machines. In: Compare the Cloud. https://www.comparethecloud.net/uncategorized/enterprise-hosting-virtual-private-servers-vs-vmware-virtual-machines/#:~:text=A%20VPS%20is%20a%20physical,with%20its%20own%20dedicated%20resources. Accessed 17 Mar 2023 
+
 1. https://azure.microsoft.com/en-us/pricing/details/container-instances/
 2. https://azure.microsoft.com/en-us/explore/global-infrastructure/sustainability/#carbon-benefits
 3. https://sustainability.google/
