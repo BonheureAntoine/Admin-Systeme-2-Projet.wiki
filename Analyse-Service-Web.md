@@ -19,13 +19,15 @@ _"La vente des produits s’effectue uniquement en B2B (revendeurs). L’entrepr
 ### Comparaison
 Logiciel|Apache|Nginx|Lighttpd
 --|--|--|--
-Opensource|V|V|V
+Opensource et gratuit |V|V|V
 Documentation|Très documenté | Documenté |Peu documenté
+Facilité d'utilisation |Débutant| Apprentissage | Compétences avancées
 Vitesse site statique| 10770 req/s |20232 req/s  | -
 Vitesse site dynamique|  108 req/s  | 108 req/s  | -
 SSL | V |V|V
 traitement contenu dynamic (natif)| V | X (Externalise le traitement du contenu dynamique, il ne fait que la transmission)| V
 Virtual Host | V | V| V
+Modulable |V(Large)|V(restreint)|V(restreint)
 
 
 ### Choix et justification
@@ -38,20 +40,21 @@ Comme les sites B2B et interne sont ne PHP/MySQL. Apache sera beaucoup plus faci
 Les serveurs Apache sont modulable, donc plus flexible et peuvent s'adapter plus efficacement lors d'une personnalisation du serveur. 
 
 ## Bibliographie
-[1] Roua K , Mar 09, 2023, NGINX vs Apache – Choisir le Meilleur Serveur Web en 2023,
+[1] Roua K , 15 mars 2023, NGINX vs Apache – Choisir le Meilleur Serveur Web en 2023,
 https://www.hostinger.fr/tutoriels/apache-vs-nginx
 
-[2] Jacques Tremblay, Mis à jours 5 mai 2020, Comparatif Apache vs Nginx: Lequel est meilleur ?,
+[2] Jacques Tremblay, 15 mars 2023, Comparatif Apache vs Nginx: Lequel est meilleur ?,
 https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread
 
-[3] Wikipédia, This page was last edited on 10 February 2023, at 21:26 (UTC), Comparison of web server software https://en.wikipedia.org/wiki/Comparison_of_web_server_software
+[3] Wikipédia, 15 mars 2023, at 21:26 (UTC), Comparison of web server software https://en.wikipedia.org/wiki/Comparison_of_web_server_software
 
-[4] Kavya Bali
-, September 7 2022, Apache Vs NGINX – Which Is The Best Web Server for You?, https://serverguy.com/comparison/apache-vs-nginx/#:%7E:text=The%20main%20difference%20between%20Apache,multiple%20requests%20within%20one%20thre
+[4] Kavya Bali, 15 mars 2023, Apache Vs NGINX – Which Is The Best Web Server for You?, https://serverguy.com/comparison/apache-vs-nginx/#:%7E:text=The%20main%20difference%20between%20Apache,multiple%20requests%20within%20one%20thre
 
-[5] John Otieno, 2022, Setup SSL Lighttpd,https://linuxhint.com/setup-ssl-lighttpd/
+[5] John Otieno, 15 mars 2023, Setup SSL Lighttpd,https://linuxhint.com/setup-ssl-lighttpd/
 
-[6] Mis à jour par gstrauss, 10 février 2023, Welcome to Lighttpd, https://redmine.lighttpd.net/projects/lighttpd/wiki#Description
+[6] Mis à jour par gstrauss, 15 mars 2023, Welcome to Lighttpd, https://redmine.lighttpd.net/projects/lighttpd/wiki#Description
 
-[7]Kinta, Dernière mise à jour : 11 février 2022, Qu’est-ce que Nginx ? Qu’est-ce que c’est et comment ça marche
+[7]Kinta, 15 mars 2023, Qu’est-ce que Nginx ? Qu’est-ce que c’est et comment ça marche
 https://kinsta.com/fr/base-de-connaissances/qu-est-ce-que-nginx/
+
+[8] Kinta 
