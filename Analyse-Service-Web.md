@@ -57,4 +57,5 @@ https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20pri
 [7]Kinta, 15 mars 2023, Qu’est-ce que Nginx ? Qu’est-ce que c’est et comment ça marche
 https://kinsta.com/fr/base-de-connaissances/qu-est-ce-que-nginx/
 
-[8] Kinta 
+[8] Kinta, 17 mars 2023, Nginx vs Apache : La comparaison des serveurs Web
+https://kinsta.com/fr/blog/nginx-vs-apache/
