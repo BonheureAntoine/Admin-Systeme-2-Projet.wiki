@@ -24,8 +24,9 @@ Documentation|Très documenté | Documenté |Peu documenté
 Vitesse site statique| 10770 req/s |20232 req/s  | -
 Vitesse site dynamique|  108 req/s  | 108 req/s  | -
 SSL | V |V|V
-traitement contenu dynamic (natif)| V | X (Externalise le traitement du contenu dynamique)| V
-Virtual Host | V | V| 
+traitement contenu dynamic (natif)| V | X (Externalise le traitement du contenu dynamique, il ne fait que la transmission)| V
+Virtual Host | V | V| V
+
 
 ### Choix et justification
 Nous allons utiliser Apache. C'est un serveur Web qui permet un déploiement de sites statiques et de sites dynamiques.
