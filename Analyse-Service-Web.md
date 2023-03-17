@@ -17,12 +17,6 @@ _"La vente des produits s’effectue uniquement en B2B (revendeurs). L’entrepr
 > * Inconvénient: Plus difficile à configurer qu'apache et nginx à cause de peu de modules ajoutable.
 
 ### Comparaison
-Logiciels| Opensource | Documentation | vitesse site static | vitesse site dynamic | traitement contenu dynamic (natif) | ssl ?
--- | -- | -- | -- | -- | -- | --
-Apache | V | Très documenté |10770 req/s | 108 req/s  | V | V
-Nginx | V | Documenté |20232 req/s  | 108 req/s  | X | V 
-Lighttpd | V | Peu documenté |V|V|V|  V 
-
 Logiciel|Apache|Nginx|Lighttpd
 --|--|--|--
 Opensource|V|V|V
