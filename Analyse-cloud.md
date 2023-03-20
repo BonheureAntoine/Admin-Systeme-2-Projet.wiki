@@ -12,15 +12,20 @@ Un VPS, ou serveur privé virtuel, est une machine virtuelle qui fournit des res
 
 ## VM <sup>2</sup>:
 
-Une VM ou machine virtuel ressemble a un VPS. La difference est que la machine virtuelle a une isolation plus complete que le vps. Le systeme d'operation du systeme hote etant partager sur un vps il peut y avoir des echanges entre utilisateur. Une autre difference est que les vms sont mieux departager au niveau des ressources alloues. Si un vps sur un serveur a besoin de toute les ressources il essaieras de les prendre et sera limiter par la machine physique. Une VM a un cpu virtuel qui lui est allouer et il n'utilisera que ses ressources a lui, qui peuvent en plus etre partager par plusieurs machine physique.
+Une VM ou machine virtuel ressemble a un VPS. La difference est que la machine virtuelle a une isolation plus complete que le vps et structurer de maniere differente. Le systeme d'operation du systeme hote etant partager sur un vps il peut y avoir des echanges entre utilisateur. Une autre difference est que les vms sont mieux departager au niveau des ressources alloues. Si un vps sur un serveur a besoin de toute les ressources il essaieras de les prendre et sera limiter par la machine physique. Une VM a un cpu virtuel qui lui est allouer et il n'utilisera que ses ressources a lui, qui peuvent en plus etre partager par plusieurs machine physique.
 
-## CaaS:
+## CaaS <sup>3</sup>:
 
 Les CaaS ou container as a service sont des containers héberger sur cloud mise a disposition par un fournisseur. Celui ci prend donc en charge la mise en place ainsi que la gestion de l'infrastructure (serveur, réseau, stockage et orchestration). Le fournisseur prend aussi en charge le maintient de la sécurité et les patchs.
 
+## ...aaS:
+
+Il existe bien d'autre solution d'hebergement cloud as a Service. IaaS, Infrastructure as a Service, qui revient a la meme chose qu'une machine virtuelle dans le cloud et qui represente la base sur laquelle tous les autres aaS dependent. PaaS, qui vise a enlever entierment la gestion de l'infrastructure pour que les developpeurs puissent se concentrer sur un niveau logique plus haut. Cela n'est pas ideal pour le client car il veut utiliser des conteneurs et pouvoir gerer leur reseau ce qui n'est pas possible avec PaaS<sup>4</sup> du au niveau d'abstraction.
+
 ## Justification du choix posé
 
-Les CaaS avec un réseau virtuel est le choix posé. La gestion de l'infrastructure ainsi que la securite par la platforme ainsi que l'évolutivité des ressources utilise font de lui le bon choix.
+Le choix a faire est donc entre vm et CaaS. S
+
 ## Traduction du choix d'architecture en schéma réseau
 ![image](https://user-images.githubusercontent.com/116933854/224796272-bce66b87-e629-4982-92d4-5ecca0907756.png)
 
@@ -105,9 +110,13 @@ La solution finale comprendra deux grande partie: la partie onprem et la partie 
 * Tell me about container as a service
 * Can I setup a container network with amazon ecs
 * Give me a list of pros and cons of using CaaS vs VPS for hosting a docker network
-## Sources
+## Sources (convention AAPS OPEN)
 1. Qu'est-CE Qu'un serveur Privé Virtuel (VPS) ? &nbsp;|&nbsp; google&nbsp;cloud &nbsp;|&nbsp; google cloud. In: Google. https://cloud.google.com/learn/what-is-a-virtual-private-server?hl=fr. Accessed 17 Mar 2023 
+
 2. May R (2017) Enterprise hosting virtual private servers vs VMware Virtual Machines. In: Compare the Cloud. https://www.comparethecloud.net/uncategorized/enterprise-hosting-virtual-private-servers-vs-vmware-virtual-machines/#:~:text=A%20VPS%20is%20a%20physical,with%20its%20own%20dedicated%20resources. Accessed 17 Mar 2023 
+
+3. Atlassian Containers as a Service. In: Atlassian. https://www.atlassian.com/microservices/cloud-computing/containers-as-a-service. Accessed 20 Mar 2023 
+
 
 1. https://azure.microsoft.com/en-us/pricing/details/container-instances/
 2. https://azure.microsoft.com/en-us/explore/global-infrastructure/sustainability/#carbon-benefits
