@@ -19,8 +19,7 @@ Notre schéma est divisé en 2 parties:
 
 La partie Hangar/Atelier est grande et peut avoir beaucoup de éléments qui ont besoin d'une ip donc nous avons concacré un réseaux pour une grande partie. S'il faut agrandir le réseaux, il sera pret à acceuillir d'autre appareil.
 
-La partie Administrative est composé de la direction, le secretaria, la comptabilité et les commerciaux. Nous avons concacré le même réseaux pour tout ces corps de métiers. Si l'entreprise s'agrandit, l'évolution sera moins importante que dans la partie hangar/atelier.
-Chaque partie aura un portail pour permettre l'entrée dans le cloud.
+La partie Administrative est composé de la direction, le secrétariat, la comptabilité et les commerciaux. Nous avons consacré des sous-réseaux pour chacun avec un nombre supplémentaire d'adresses pour un futur agrandissement de l'entreprise.
 
 ### La zone du cloud
 La Trusted zone qui sera la zone la plus protégé de l'entreprise.
