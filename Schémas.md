@@ -1,7 +1,7 @@
 # Schémas
 ## Schéma de l'ensemble du réseaux
 
-![224798268-e3dc2b43-255e-4f85-ae60-63b634b6185e](https://user-images.githubusercontent.com/116933854/226066532-1ca4f804-9f2d-4dd0-8920-432704893a0b.png)
+![image](https://user-images.githubusercontent.com/114523210/226617486-ba9f6969-3359-457e-ae8f-1c17b9f75362.png)
 
 
 ## Description du schéma de l'ensemble du réseaux
