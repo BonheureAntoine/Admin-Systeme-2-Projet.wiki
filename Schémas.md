@@ -3,7 +3,11 @@
 
 ![image](https://user-images.githubusercontent.com/114523210/226671044-8d411f80-3a77-4a64-8e1a-0db2c1451487.png)
 
+## Schéma de conteneurisation
 
+![image](https://user-images.githubusercontent.com/116933854/226750296-b8664f12-bac5-42b5-b0f0-da27227d9a55.png)
+
+Le reseau de conteneurisation se base sur le drive ipvlan configurer en mode L3. Chaque subnet representer sur le schéma communique entre eux a travers l'eth0 qui fait comme un routeur L3. C'est aussi a travers ce "routeur" que la dmz a acces a l'internet. Elle permet donc aussi de gerer le traffic entrant comme un firewall.
 
 ## Description du schéma de l'ensemble du réseaux
 Notre schéma est divisé en 2 parties:
