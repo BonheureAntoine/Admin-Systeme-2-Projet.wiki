@@ -46,4 +46,4 @@ Les parties sont bien définis mais il reste encore une réflexion sur le firewa
 
 ![image](https://user-images.githubusercontent.com/116933854/226751167-b78c930e-1f39-46ae-bb3b-73ab47151c63.png)
 
-Le reseau de conteneurisation se base sur le drive ipvlan configurer en mode L3. Chaque subnet representer sur le schéma communique entre eux a travers l'eth0 qui fait comme un routeur L3. C'est aussi a travers ce "routeur" que la dmz a acces a l'internet. Elle permet donc aussi de gerer le traffic entrant comme un firewall.
+Le reseau de conteneurisation se base sur le driver ipvlan configurer en mode L3. Chaque subnet representer sur le schéma communique entre eux a travers l'eth0 qui fait comme un routeur L3. C'est aussi a travers ce "routeur" que la dmz a acces a l'internet. Elle permet donc aussi de gerer le traffic entrant comme un firewall.
