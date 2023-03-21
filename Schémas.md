@@ -3,12 +3,6 @@
 
 ![image](https://user-images.githubusercontent.com/114523210/226671044-8d411f80-3a77-4a64-8e1a-0db2c1451487.png)
 
-## Schéma de conteneurisation
-
-![image](https://user-images.githubusercontent.com/116933854/226751167-b78c930e-1f39-46ae-bb3b-73ab47151c63.png)
-
-Le reseau de conteneurisation se base sur le drive ipvlan configurer en mode L3. Chaque subnet representer sur le schéma communique entre eux a travers l'eth0 qui fait comme un routeur L3. C'est aussi a travers ce "routeur" que la dmz a acces a l'internet. Elle permet donc aussi de gerer le traffic entrant comme un firewall.
-
 ## Description du schéma de l'ensemble du réseaux
 Notre schéma est divisé en 2 parties:
  - La zone de l'entreprise des éléments physique et elle est divisé en 2:
@@ -47,3 +41,9 @@ Il y a un firewall mis entre l'internet et la partie cloud. Il est la pour repr�
 
 ### En conclusion,
 Les parties sont bien définis mais il reste encore une réflexion sur le firewall/ la protection qu'on éffectuera sur les différentes parties.
+
+## Schéma de conteneurisation
+
+![image](https://user-images.githubusercontent.com/116933854/226751167-b78c930e-1f39-46ae-bb3b-73ab47151c63.png)
+
+Le reseau de conteneurisation se base sur le drive ipvlan configurer en mode L3. Chaque subnet representer sur le schéma communique entre eux a travers l'eth0 qui fait comme un routeur L3. C'est aussi a travers ce "routeur" que la dmz a acces a l'internet. Elle permet donc aussi de gerer le traffic entrant comme un firewall.
