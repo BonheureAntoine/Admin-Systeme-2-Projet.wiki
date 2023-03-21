@@ -1,7 +1,8 @@
 # Schémas
 ## Schéma de l'ensemble du réseaux
 
-![image](https://user-images.githubusercontent.com/114523210/226671044-8d411f80-3a77-4a64-8e1a-0db2c1451487.png)
+![image](https://user-images.githubusercontent.com/114523210/226751974-3918cbd8-67e4-48db-9168-e945d3344ca1.png)
+
 
 ## Description du schéma de l'ensemble du réseaux
 Notre schéma est divisé en 2 parties:
