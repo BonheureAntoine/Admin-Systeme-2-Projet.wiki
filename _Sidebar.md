@@ -4,13 +4,13 @@
 2. [**Schémas**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Sch%C3%A9mas)
 ## Web
   - [**Analyse**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web)
-  - [Documentation](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Documentation-du-Web)
+  - [**Documentation**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Documentation-du-Web)
 ## Mail
   - [**Analyse**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-mail)
 ## Cloud
   - [**Analyse**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-cloud)
 ## Autres Documentations
-  -[Documentation de la base de données](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Documentation-de-la-base-de-donn%C3%A9es)
+  - [**Documentation de la base de données**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Documentation-de-la-base-de-donn%C3%A9es)
 
 
 [**Bibliographie**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Bibliographie)
