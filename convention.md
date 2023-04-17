@@ -1,4 +1,5 @@
-Azure:
-xx_AdminII_2TM2-2
+Ressource group: 
+RG_AdminII_2TM2-2
 
-xx = nom de ressource
+Container registry:
+CRAdminII2TM22
