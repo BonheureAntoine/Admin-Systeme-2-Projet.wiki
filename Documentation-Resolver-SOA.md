@@ -7,7 +7,7 @@ Si la manipulation interagit avec le container registry il faudra s'y etre conne
 
 Pour changer la config ou autre fichier present sur le container en cours d'execution il suffit de se connecter via le cli azure avec la commande `az container exec --resource-group RG_AdminII_2TM2-2 --name internal-resolver --exec-command "/bin/sh"`. Cela donne acces a un shell bash dans le conteneur ce qui permet de changer les fichiers de config. Les fichiers de configs sont dans le repertoire '/etc/bind`.
 
-Pour le changer de maniere persistente il faut changer la configuration en local et rebuild l'image avec docker (l'image doit etre tag `CRAdminII22TM22.azurecr.io/internal/internal-x` x etant web ou soa.). Ensuite il faut push l'image avec le tag "latest" sur le container registry "CRAdminII2TM22" avec la commande (`docker push CRAdminII22TM22.azurecr.io/internal/internal-x` x etant resovler ou soa.
+Pour le changer de maniere persistente il faut changer la configuration en local et rebuild l'image avec docker (l'image doit etre tag `CRAdminII22TM22.azurecr.io/internal/internal-x` x etant resolver ou soa.). Ensuite il faut push l'image avec le tag "latest" sur le container registry "CRAdminII2TM22" avec la commande (`docker push CRAdminII22TM22.azurecr.io/internal/internal-x` x etant resovler ou soa.
 
 ### Organisation config
 
