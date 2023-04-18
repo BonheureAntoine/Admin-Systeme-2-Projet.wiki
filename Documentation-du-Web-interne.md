@@ -27,7 +27,7 @@ Il y a plusieurs possibilités de changement de configuration :
 ### Modification des configurations du server apache
 - copier les configurations des sites dans `/etc/apache2/sites-available`.
 
-Le dossier de base dans le server
+Le dossier de base dans le server:
 ```
 /etc/apache2/sites-available
                             ├── 📜intranet.conf (configuration de ma page PHP)
@@ -39,7 +39,7 @@ Le dossier de base dans le server
 ### Modifications des configurations des pages
 - copier les dossiers des pages avec les pages dans `/var/www`.
 
-Le dossier de base dans le server
+Le dossier de base dans le server:
 ```
 /var/www
         ├── 📂html
