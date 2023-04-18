@@ -7,17 +7,33 @@ Si la manipulation interagit avec le container registry il faudra s'y etre conne
 
 Pour changer la config ou autre fichier present sur le container en cours d'execution il suffit de se connecter via le cli azure avec la commande `az container exec --resource-group RG_AdminII_2TM2-2 --name internal-resolver --exec-command "/bin/sh"`. Cela donne acces a un shell bash dans le conteneur ce qui permet de changer les fichiers de config. Les fichiers de configs sont dans le repertoire '/etc/bind`.
 
-Pour le changer de maniere persistente il faut changer la configuration en local et rebuild l'image avec docker (l'image doit etre tag `CRAdminII22TM22.azurecr.io/internal/internal-x` x etant resolver ou soa.). Ensuite il faut push l'image avec le tag "latest" sur le container registry "CRAdminII2TM22" avec la commande (`docker push CRAdminII22TM22.azurecr.io/internal/internal-x` x etant resovler ou soa.
+```
+Root
+  └── 📂etc
+       └── 📂bind
+            └── 📜named.conf
+            └── 📜woodytoys.lab.zone
+```
+
+Pour le changer de maniere persistente il faut changer la configuration en local et rebuild l'image avec docker (l'image doit etre tag `CRAdminII22TM22.azurecr.io/internal/internal-resolver`. Ensuite il faut push l'image avec le tag "latest" sur le container registry "CRAdminII2TM22" avec la commande `docker push CRAdminII22TM22.azurecr.io/internal/internal-resolver`.
+La configuration local est dans le git sous `Woodytoys/private/resolver`
+```
+Woodytoys
+    └── 📂Woodytoys
+         └── 📂private
+              └── 📂resolver
+                   └── 📜named.conf
+                   └── 📜woodytoys.lab.zone
+                   └── 📜Dockerfile
+
+```
+
 
 ### Organisation config
 
-1. SOA
+Il y a deux fichier de configuration pour le resolver. "named.conf" qui definit le fonctionnement du service bind et "woodytoys.lab.zone" qui reprend les informations de la zone woodytoys.lab. Ces deux fichiers se trouvent dans `/etc/bind` sur le container et dans `Woodytoys/private/resolver` au niveau du git.
 
-Il y a deux fichier de configuration pour le SOA. "named.conf" qui definit le fonctionnement du service bind et "woodytoys.lab.zone" qui reprend les informations de la zone. Ces deux fichiers se retrouvent tout les deux dans `/etc/bind` sur le container et dans `Woodytoys/private/SOA` au niveau du git.
-
-2. Resolver
-
-Il y a un fichier de configuration pour le resolver. "named.conf" qui definit le fonctionnement du service bind. Ce fichier se trouve dans `/etc/bind` sur le container et dans `Woodytoys/private/resolver` au niveau du git.
+Pour rajouter un ressource record dans la zone il suffit de l'ajouter a la fin du fichier de zone en respectant la meme mise en forme.
 
 ### Ajout record
 
@@ -46,3 +62,5 @@ Pour les conteneurs azure:
 Pour le resolver:
 
 * quand le resolver ne donne pas la bonne adresse ip ca peut etre du a un changement dans le réseau.
+* Si le resolver ne trouve aucun ressource record pour la zone woodytoys.lab c'est possible que la zone n'ai pas été charger. Pour voir cela il faut consulter les logs qui en donneront aussi la raison. Alternativement en etant connecter sur le conteneur la commande `named-checkzone woodytoys.lab.zone` donnera l'erreur.
+* Les clients peuvent chercher sur le mauvais serveur, dans ce cas il faut indiquer l'adresse ip du resolveur dans le fichier `/etc/resolv.conf` du client
