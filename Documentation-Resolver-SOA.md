@@ -19,6 +19,10 @@ Il y a deux fichier de configuration pour le SOA. "named.conf" qui definit le fo
 
 Il y a un fichier de configuration pour le resolver. "named.conf" qui definit le fonctionnement du service bind. Ce fichier se trouve dans `/etc/bind` sur le container et dans `Woodytoys/private/resolver` au niveau du git.
 
+### Ajout record
+
+De même que la config pour changer les données dans la zone dans le conteneur il faut se connecter sur le conteneur avec la commande `az container exec --resource-group RG_AdminII_2TM2-2 --name internal-soa --exec-command "/bin/sh"`. Il suffit ensuite de modifier le fichier de zone qui se trouve sur `/etc/bind/woodytoys.lab.zone`. Une fois modifier le service peut etre relancer avec named `restart`.
+
 ## Troubleshooting
 ### Logs
 1. Conteneur
