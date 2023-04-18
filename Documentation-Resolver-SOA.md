@@ -39,4 +39,10 @@ Les logs du service bind sont accesiblent dans le repertoir ` /var/log/syslog` d
 
 Nous travaillons sur des volumes pour avoir des logs persistent au dela du cycle de vie du conteneur.
 ### Erreurs frequentes
+Pour les conteneurs azure:
+
 [azure](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-troubleshooting)
+
+Pour le resolver:
+
+* quand le resolver ne donne pas la bonne adresse ip ca peut etre du a un changement dans le réseau.
