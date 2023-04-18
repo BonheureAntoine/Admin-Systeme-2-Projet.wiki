@@ -48,3 +48,20 @@ Le dossier de base dans le server:
 ```
 
 Pour tout ajout, suppression et modification de pages persistant, il faudra rebuilt l'images du conteneur, la renomer et la push dans le cloud . Il faudra restart le conteneur.
+Pour rebuilt l'image, voici un exemple de Dockerfile:
+```
+# L'image initiale
+FROM php:8.0-apache
+
+# Installation des extensions de mysql et msqli dans mon image
+RUN docker-php-ext-install mysqli pdo pdo_mysql && docker-php-ext-enable mysqli
+
+# Ajout des fichiers de configurations et des pages dans l'image
+RUN mkdir /var/log/apache2/php
+COPY ./config/intranet.conf /etc/apache2/sites-available/
+COPY ./sites/ /var/www/
+
+# Retirer la page par défaut et initialiser la page PHP
+RUN a2dissite 000-default.conf
+RUN a2ensite intranet.conf
+```
