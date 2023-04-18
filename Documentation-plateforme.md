@@ -1,0 +1,3 @@
+## Nouveau dev:
+
+En cas d'un nouveau dev travaillant sur le projet il faut commencer par le rajouter dans l'active directory azure (dans le cadre de ce projet nous sommes sur celui de l'ephec et n'y avons donc pas accès). Une fois dans l'AD il faut lui donner acces au ressource necessaire. Cela peut etre fait facilement a travers le portail azure. Une fois sur le portail azure, il faut naviguer sur le ressource groupe. Dans l'onglet access control on ajoute un "role assignment" (concretement le bouton ajouter). Il faut ensuite selectionner le membre dans l'active directory et lui donner les roles necessaires. (voir [Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/)
