@@ -4,23 +4,23 @@
 
 ### Portal
 
-Beaucoup d'action et de manipulation des services peuvent etre fait a travers le portail azure. Pour s'y connecter il suffit de naviguer sur portal.azure.com et de s'identifier avec votre compte microsoft lier a l'entreprise.
+Beaucoup d'action et de manipulation des services peuvent être fait à travers le portail azure. Pour s'y connecter il suffit de naviguer sur portal.azure.com et de s'identifier avec votre compte Microsoft liée à l'entreprise.
 
 ### Azure CLI
 
-Pour installer le CLI azure afin de travailler sur les services azure dans une ligne de commande ou avec powershell il faut avoir au installer au prealable l'extension azure. Pour ce faire il suffit de suivre la procedure detailler sur ce [guide](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) microsoft.
+Pour installer le CLI azure afin de travailler sur les services azure dans une ligne de commande ou avec powershell il faut avoir à installer au préalable l'extension azure. Pour ce faire, il suffit de suivre la procédure détaillée sur ce [guide](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) Microsoft.
 
-Une fois installer, il suffit de taper `az login` dans la ligne de commande. Si votre machine a un navigateur vous serez rediriger sur celui-ci afin de vous connectez avec votre compte microsoft. Si votre machine n'as pas de navigateur il est possible d'utiliser la commande `az login –use-device-code`. Cela vous permet de vous connecter en utilisant un navigateur sur une autre machine. Il suffit de naviguer sur _https://microsoft.com/devicelogin_ et d'entrer le code que vous a retourner la commande.
+Une fois installé, il suffit de taper `az login` dans la ligne de commande. Si votre machine à un navigateur vous êtes redirigée sur celui-ci afin de vous connecter avec votre compte Microsoft. Si votre machine n'as pas de navigateur il est possible d'utiliser la commande `az login –use-device-code`. Cela vous permet de vous connecter en utilisant un navigateur sur une autre machine. Il suffit de naviguer sur _https://microsoft.com/devicelogin_ et d'entrer le code que vous a retourné la commande.
 
 ### Azure Container Registry
 
-Pour se connecter
+Pour se connecter au registre de conteneur azure il faut tout d’abord être connecter avec son compte azure. 
 
 ## Nouvel employer
 
 ### Ajout Active Directory
 
-Cette section ne sera pas detaillee en vue du fait que nous n'avons pas eu acces a ces fonctionalites en tant qu'etudiant de l'Ephec.
+Cette section ne sera pas détaillée en vue du fait que nous n'avons pas eu accès à ces fonctionnalités en tant qu'étudiant de l'Ephec.
 
 Pour plus d'information veuillez consulter _https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/add-users-azure-active-directory_.
 
@@ -28,9 +28,22 @@ Pour plus d'information veuillez consulter _https://learn.microsoft.com/en-us/az
 
 ## Container
 
+### Nouveau
+
+Pour déployer un nouveau service dans le cloud azure sous forme d’instance de conteneur il faut d’abord avoir créé et tester en local le conteneur à déployer.
+
+Une fois le Dockerfile correctement rédigée il faut d’abord build l’image du conteneur avec `docker build -t <nom du groupe de ressource.azurecr.io/<nom de l’image> <adresse relative du Dockerfile>`. Une fois que l’image est build il faut se connecter au cli azure et ensuite au registre de conteneur en suivant les étapes détaillées ci-dessus. Une fois connecter l’image peut être push sur le conteneur de registre avec la commande `docker push <nom du groupe de ressource.azurecr.io/<nom de l’image>`
+
 ### Mise a jour
 
-### Nouveau
+Pour mettre à jour un conteneur il faut mettre à jour le Dockerfile qui le crée. Cela implique de changer le tag de l’image sur lequel se base le conteneur. `FROM exemple/exemple:1.1` deviendrait `FROM exemple/exemple:1.2` pour passer d’une version 1.1 a une version 1.2 de l’image de base.
+
+Si le service requiert des changements au niveau de ses configurations il est important de le faire selon la documentation relative au service avant la prochaine étape.
+
+Après avoir modifier le Dockerfile il faut rebuild l’image avec Docker : `docker build -t <nom du groupe de ressource.azurecr.io/<nom de l’image> <adresse relative du Dockerfile>`. Une fois build avec l’image correct il faut être connecter au registre de conteneur, voir plus haut. La nouvelle image peut ensuite être push sur le conteneur de registre avec la commande `docker push <nom du groupe de ressource.azurecr.io/<nom de l’image>`.
+
+Ces étapes ne détaille pas le tag de version à utiliser et cela utilisera donc le tag ‘latest’ automatiquement. Ce tag est le même que celui utilisé lors de la création des conteneurs. Cela permet de relancer le service avec la nouvelle image soit dans le portail azure soit dans le CLI avec `az container restart --name <le nom du conteneur> --resource-group <le nom du groupe de ressource`.
+
 
 ## Regle firewall
 
@@ -51,5 +64,82 @@ Pour plus d'information veuillez consulter _https://learn.microsoft.com/en-us/az
 
 # Web
 
+## Interne
+
+### Dossiers et fichier de configuration
+
+Arborescence du dossier ./Woodytoys/private/web
+
+Le Dockerfile est composé : 
+```
+# Image de base du server web 
+# https://hub.docker.com/_/php
+# Dans le section apache il y a plus d'explication sur cette image
+# php:<version>-apache
+FROM php:8.0-apache
+
+# associer des commandes mysqli et sql dans l'image apache
+RUN docker-php-ext-install mysqli pdo pdo_mysql && docker-php-ext-enable mysqli
+
+# Création de dossier dans l'image pour les fichiers du sites
+RUN mkdir /var/log/apache2/php
+
+# Ajout des fichiers de configuration et du sites dans les dossiers adéquat 
+COPY ./config/intranet.conf /etc/apache2/sites-available/
+COPY ./sites/ /var/www/
+
+# Désactivation du fichier de configuration du site par défaut
+RUN a2dissite 000-default.conf
+# Activation du fichier de configuration du site
+RUN a2ensite intranet.conf
+```
+
+### Modification de la configuration
+
+
+
+
+## Public
+
+### Dossiers et fichier de configuration
+
+Arborescence du dossier ./Woodytoys/public/web
+
+```
+# Image de base du server web 
+# https://hub.docker.com/_/php
+# Dans le section apache il y a plus d'explication sur cette image
+# php:<version>-apache
+FROM php:8.0-apache
+
+# associer des commandes mysqli et sql dans l'image apache
+RUN docker-php-ext-install mysqli pdo pdo_mysql && docker-php-ext-enable mysqli
+
+
+#Créer des répertoires log pour les deux sites
+RUN mkdir /var/log/apache2/html
+RUN mkdir /var/log/apache2/php
+
+COPY ./mysite/ /var/www/
+
+#Configuration apache et des virtual hosts
+COPY ./config/ports.conf /etc/apache2/
+COPY ./config/apache2.conf /etc/apache2/
+COPY ./config/sites/b2b.conf /etc/apache2/sites-available/
+COPY ./config/sites/vitrine.conf /etc/apache2/sites-available/
+
+#Configuration resolution de nom interne
+COPY ./resolv.conf /etc/
+
+#Faire le lien entre sites-available et sites-enabled
+RUN a2dissite 000-default.conf
+
+RUN a2ensite vitrine.conf   
+RUN a2ensite b2b.conf
+```
+
+
+
 # Mail
+
 
