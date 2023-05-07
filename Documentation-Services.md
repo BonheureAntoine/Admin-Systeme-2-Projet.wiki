@@ -32,7 +32,7 @@ Pour plus d'information veuillez consulter _https://learn.microsoft.com/en-us/az
 
 Pour déployer un nouveau service dans le cloud azure sous forme d’instance de conteneur il faut d’abord avoir créé et tester en local le conteneur à déployer.
 
-Une fois le Dockerfile correctement rédigée il faut d’abord build l’image du conteneur avec `docker build -t <nom du groupe de ressource.azurecr.io/<nom de l’image> <adresse relative du Dockerfile>`. Une fois que l’image est build il faut se connecter au cli azure et ensuite au registre de conteneur en suivant les étapes détaillées ci-dessus. Une fois connecter l’image peut être push sur le conteneur de registre avec la commande `docker push <nom du groupe de ressource.azurecr.io/<nom de l’image>`
+Une fois le Dockerfile correctement rédigée il faut d’abord build l’image du conteneur avec `docker build -t <nom du groupe de ressource.azurecr.io/<nom de l’image> <adresse relative du Dockerfile>`. Une fois que l’image est build il faut se connecter au cli azure et ensuite au registre de conteneur en suivant les étapes détaillées ci-dessus. Une fois connecter l’image peut être push sur le conteneur de registre avec la commande `docker push <nom du registre de conteneur.azurecr.io/<nom de l’image>`
 
 ### Mise a jour
 
@@ -40,7 +40,7 @@ Pour mettre à jour un conteneur il faut mettre à jour le Dockerfile qui le cr�
 
 Si le service requiert des changements au niveau de ses configurations il est important de le faire selon la documentation relative au service avant la prochaine étape.
 
-Après avoir modifier le Dockerfile il faut rebuild l’image avec Docker : `docker build -t <nom du groupe de ressource.azurecr.io/<nom de l’image> <adresse relative du Dockerfile>`. Une fois build avec l’image correct il faut être connecter au registre de conteneur, voir plus haut. La nouvelle image peut ensuite être push sur le conteneur de registre avec la commande `docker push <nom du groupe de ressource.azurecr.io/<nom de l’image>`.
+Après avoir modifier le Dockerfile il faut rebuild l’image avec Docker : `docker build -t <nom du groupe de ressource.azurecr.io/<nom de l’image> <adresse relative du Dockerfile>`. Une fois build avec l’image correct il faut être connecter au registre de conteneur, voir plus haut. La nouvelle image peut ensuite être push sur le conteneur de registre avec la commande `docker push <nom du registre de conteneur.azurecr.io/<nom de l’image>`
 
 Ces étapes ne détaille pas le tag de version à utiliser et cela utilisera donc le tag ‘latest’ automatiquement. Ce tag est le même que celui utilisé lors de la création des conteneurs. Cela permet de relancer le service avec la nouvelle image soit dans le portail azure soit dans le CLI avec `az container restart --name <le nom du conteneur> --resource-group <le nom du groupe de ressource`.
 
@@ -81,7 +81,7 @@ FROM php:8.0-apache
 # associer des commandes mysqli et sql dans l'image apache
 RUN docker-php-ext-install mysqli pdo pdo_mysql && docker-php-ext-enable mysqli
 
-# Création de dossier dans l'image pour les fichiers du sites
+#Création du répertoire log 
 RUN mkdir /var/log/apache2/php
 
 # Ajout des fichiers de configuration et du sites dans les dossiers adéquat 
@@ -94,7 +94,11 @@ RUN a2dissite 000-default.conf
 RUN a2ensite intranet.conf
 ```
 
-### Modification de la configuration
+### Modification de la configuration 
+
+Modification du nom des fichiers des sites 
+Il faudra les modifier dans le fichier de configuration du fichier du site
+Ajout d’un site
 
 
 
@@ -105,6 +109,7 @@ RUN a2ensite intranet.conf
 
 Arborescence du dossier ./Woodytoys/public/web
 
+Le Dockerfile est composé : 
 ```
 # Image de base du server web 
 # https://hub.docker.com/_/php
@@ -120,9 +125,9 @@ RUN docker-php-ext-install mysqli pdo pdo_mysql && docker-php-ext-enable mysqli
 RUN mkdir /var/log/apache2/html
 RUN mkdir /var/log/apache2/php
 
-COPY ./mysite/ /var/www/
-
 #Configuration apache et des virtual hosts
+# Ajout des fichiers de configuration et des sites dans les dossiers adéquat 
+COPY ./mysite/ /var/www/
 COPY ./config/ports.conf /etc/apache2/
 COPY ./config/apache2.conf /etc/apache2/
 COPY ./config/sites/b2b.conf /etc/apache2/sites-available/
@@ -131,12 +136,14 @@ COPY ./config/sites/vitrine.conf /etc/apache2/sites-available/
 #Configuration resolution de nom interne
 COPY ./resolv.conf /etc/
 
-#Faire le lien entre sites-available et sites-enabled
+# Désactivation du fichier de configuration du site par défaut
 RUN a2dissite 000-default.conf
-
+# Activation des fichiers de configuration des sites
 RUN a2ensite vitrine.conf   
 RUN a2ensite b2b.conf
 ```
+
+### Modification de la configuration
 
 
 
