@@ -162,7 +162,7 @@ RUN a2ensite b2b.conf
 ## Modification de la configuration 
 
 Configuration | Données
-–|-- 
+--|-- 
 Fichier configuration | Le fichier de configuration est séparé en plusieurs fichiers pour une distinction plus claire 
 Virtual Hosting	 | Par noms car demander dans les consignes (possibles de le faire par ports mais beaucoup de modification
 Logs | Création des dossiers pour une référence des erreurs
