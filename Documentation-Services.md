@@ -70,6 +70,16 @@ Ces étapes ne détaille pas le tag de version à utiliser et cela utilisera don
 
 Arborescence du dossier ./Woodytoys/private/web
 
+````
+./Woodytoys/private/web
+                     ├── 📂 config
+                              └── 📃 intranet.conf
+                     └── 📂 sites
+                              ├── 📂 php
+                                       └──📃 index.php
+                              └── 📂 html
+```
+
 Le Dockerfile est composé : 
 ```
 # Image de base du server web 
@@ -99,6 +109,21 @@ RUN a2ensite intranet.conf
 ### Dossiers et fichier de configuration
 
 Arborescence du dossier ./Woodytoys/public/web
+
+```
+./Woodytoys/public/web
+                     ├── 📂 config
+                              ├── 📂 sites
+                                       ├── 📃 b2b.conf
+                                       └── 📃 vitrine.conf
+                              ├── 📃 ports.conf
+                              └── 📃 apache2.conf
+                     └── 📂 mysite
+                              ├── 📂 php
+                                       └──📃 index.php
+                              └── 📂 html
+                                       └──📃 index.html
+```
 
 Le Dockerfile est composé : 
 ```
