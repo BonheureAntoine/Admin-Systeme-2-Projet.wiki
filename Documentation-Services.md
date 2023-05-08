@@ -172,9 +172,14 @@ Logs | Création des dossiers pour une référence des erreurs
 * Modification du nom des fichiers des sites 
 
 Il faudra les modifier dans le fichier de configuration du fichier du site
-* Ajout d’un site
+* Ajouter un site
 
-Il faudra créer le fichier du site et son fichier de configuration. Ensuite il faudra les copier dans l’image. ( Le fichier du site sera copié automatiquement mais je fichier de configuration non). Enfin il faudra activer le lien entre le serveur apache et le fichier de configuration avec `RUN a2ensite <fichier de configuration(fichier.conf)>`.
+Pour ajouter un site, il faut ajouter le fichier du site dans un des dossiers html ou php. Ensuite il faut ajouter le fichier de configuration du site pour faire du virtual hosting.  
+
+Il faut faire attention pour le virtual hosting. Dans cette configuration ci, il est fait par nom. Donc c’est le nom qui influence comment arriver à la page web. Il est possible de le faire par ports mais il faudra changer beaucoup de lignes de configurations.
+
+Enfin il faudra activer le lien entre le serveur apache et le fichier de configuration avec `RUN a2ensite <fichier de configuration(fichier.conf)>`.
+
 
 
 
