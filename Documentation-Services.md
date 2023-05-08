@@ -94,14 +94,6 @@ RUN a2dissite 000-default.conf
 RUN a2ensite intranet.conf
 ```
 
-### Modification de la configuration 
-
-* Modification du nom des fichiers des sites 
-Il faudra les modifier dans le fichier de configuration du fichier du site
-* Ajout d’un site
-Il faudra créer le fichier du site et son fichier de configuration. Ensuite il faudra les copier dans l’image. ( Le fichier du site sera copié automatiquement mais je fichier de configuration non). Enfin il faudra activer le lien entre le serveur apache et le fichier de configuration avec `RUN a2ensite <fichier de configuration(fichier.conf)>`.
-
-
 ## Public
 
 ### Dossiers et fichier de configuration
@@ -142,7 +134,13 @@ RUN a2ensite vitrine.conf
 RUN a2ensite b2b.conf
 ```
 
-### Modification de la configuration
+## Modification de la configuration 
+
+* Modification du nom des fichiers des sites 
+Il faudra les modifier dans le fichier de configuration du fichier du site
+* Ajout d’un site
+Il faudra créer le fichier du site et son fichier de configuration. Ensuite il faudra les copier dans l’image. ( Le fichier du site sera copié automatiquement mais je fichier de configuration non). Enfin il faudra activer le lien entre le serveur apache et le fichier de configuration avec `RUN a2ensite <fichier de configuration(fichier.conf)>`.
+
 
 
 
