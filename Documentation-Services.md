@@ -70,7 +70,7 @@ Ces étapes ne détaille pas le tag de version à utiliser et cela utilisera don
 
 Arborescence du dossier ./Woodytoys/private/web
 
-````
+```
 ./Woodytoys/private/web
                      ├── 📂 config
                               └── 📃 intranet.conf
