@@ -103,6 +103,9 @@ RUN a2dissite 000-default.conf
 # Activation du fichier de configuration du site
 RUN a2ensite intranet.conf
 ```
+Configuration| Données
+--|--
+Virtual Hosting | Par noms
 
 ## Public
 
