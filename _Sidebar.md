@@ -5,6 +5,7 @@
 ## Web
   - [**Analyse**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-Service-Web)
   - [**Documentation**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Documentation-Services#web)
+  - [**Sécurité**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-s%C3%A9curit%C3%A9-Web)
 ## Mail
   - [**Analyse**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Analyse-mail)
   - [**Documentation**](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Documentation-Services#mail)
