@@ -206,17 +206,61 @@ Dossier qui liste les configurations des autres services disponibles par des lie
 
 ### Procédures
 
-* Ajouter un site
+#### Ajouter un site
 
-Pour ajouter un site, il faut ajouter le fichier du site dans un des dossiers html ou php. Ensuite il faut ajouter le fichier de configuration du site pour faire du virtual hosting.  
+##### Partie Apache
+
+Pour ajouter un site, il faut ajouter le fichier du site dans un des dossiers html ou php. Ensuite il faut ajouter le fichier de configuration du site qui contient un Virtual Host.
+
+Exemple de Virtual host:
+
+```
+<VirtualHost *:80>
+
+        # Attribue une adresse mail d'un administrateur à contacter lors d'erreurs survenues au client.
+        #ServerAdmin WoodyToys@contact.be
+	ServerAdmin webmaster@localhost
+        # Définit l'emplacement où récupérer les ressources HTML/PHP/CSS du site B2B à récupérer dans le dossier spécifié
+        DocumentRoot /var/www/php/
+        # La directive ServeName permet de pouvoir identifier le VirtualHost
+        ServerName b2b.m2-2.ephec-ti.be
+        # La directive ServerAlias définit une façon alternative au ServerName pour atteindre le site b2b
+        ServerAlias b2b.m2-2.ephec-ti.be
+        # Définit l'emplacement des erreurs survenues pour le client lors de l'accès au site b2b
+        ErrorLog ${APACHE_LOG_DIR}/php/b2b_errors.log
+
+        <Directory /var/www/php>
+                # -Indexes : option permettant de pouvoir désactiver le listage du dossier courant
+                # +FollowSymLinks : Active le suivi des liens symboliques
+                #Options -Indexes +FollowSymLinks
+                # Permet la configuration d'un .htaccess pour le virtualhost b2b
+                AllowOverride All
+        </Directory>
+
+</Virtualhost>
+```
 
 Il faut faire attention pour le virtual hosting. Dans cette configuration, elle est fait par nom. Donc c’est le nom qui influence comment arriver à la page web. Il est possible de le faire par ports mais il faudra changer beaucoup de lignes de configurations. Il est important que le `ServerName` soit différent pour chacun.
 
-Enfin il faudra activer le lien entre le serveur apache et le fichier de configuration avec `RUN a2ensite <fichier de configuration(fichier.conf)>`.
+Lorsque la configuration du fichier du Virtual Host est terminé, il faut dès lors inscrire la commande dans le Docker file:
 
-* Configurer le serveur
+* `RUN a2ensite <fichier de configuration(fichier.conf)>`
 
-Pour toutes configurations du serveur, il faut modifier le fichier `apache2.conf`. 
+qui permet d'activer le lien de la configuration entre le fichier du Virtual Host et le serveur Apache. Ensuite il sera possible de voir si le site a bien été activé en listant les fichiers dans le dossier sites-enabled :
+
+`ls -l /etc/apache2/sites-enabled`
+
+Cette procédure permet que le site soit configurer de manière permanente.
+
+##### Partie DNS
+
+
+
+
+
+#### Configurer le serveur
+
+Pour toutes configurations du serveur, il faut modifier le fichier `apache2.conf`. Nous avons pris le configuration de base du fichier car elle convient aux besoins demandés et à la configuration du Virtual Hosts utilisé. Nous ajoutons juste la configuration des différents Virtual Hosts via des fichiers de configuration.
 
 Ensuite il faut le copier dans la configuration de l'image. Cette étape ce fait dans Docker file en inscrivant `COPY ./config/apache2.conf /etc/apache2/`. Ce qui permet à votre image d'être modifié de façon permanente.
 
