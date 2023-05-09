@@ -72,16 +72,16 @@ Comme son nom l'indique une mauvaise configuration de database est une porte ouv
 
  Lorsque riens n'est mis en œuvre les configurations sont faites conservés par défaut .Une configuration par défaut est faible et facilement exploitable car toute les informations sont connue.
 
- 5.1 Exemple de mauvaise configuration:
+ 8.1 Exemple de mauvaise configuration:
  
 ```
-  5.1.1 Débogage activé.
+  8.1.1 Débogage activé.
 
-  5.1.2 Autorisations de dossier incorrectes.
+  8.1.2 Autorisations de dossier incorrectes.
 
-  5.1.3Utilisation de comptes ou de mots de passe par défaut.
+  8.1.3Utilisation de comptes ou de mots de passe par défaut.
 
-  5.1.4 Pages de configuration / configuration activées.
+  8.1.4 Pages de configuration / configuration activées.
 ```
 ## Solution possible
 
