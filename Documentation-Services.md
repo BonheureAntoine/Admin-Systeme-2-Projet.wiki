@@ -166,22 +166,25 @@ Configuration | Données
 Images de base | php:8.0-apache
 Fichier configuration | Le fichier de configuration est séparé en plusieurs fichiers pour une distinction plus claire 
 Virtual Hosting	 | Par noms car demander dans les consignes (possibles de le faire par ports mais beaucoup de modification
+Ports | 80 (443 pour la sécurisation)
 Logs | Création des dossiers pour une référence des erreurs
+Servername utilisé | <ul><li> www.m2-2.ephec-ti.be</li><li>b2b.m2-2.ephec-ti.be </li><li>intranet.woodytoys.lab</li></ul>
 
 
 
-* Modification du nom des fichiers des sites 
-
-Il faudra les modifier dans le fichier de configuration du fichier du site
 * Ajouter un site
 
 Pour ajouter un site, il faut ajouter le fichier du site dans un des dossiers html ou php. Ensuite il faut ajouter le fichier de configuration du site pour faire du virtual hosting.  
 
-Il faut faire attention pour le virtual hosting. Dans cette configuration ci, il est fait par nom. Donc c’est le nom qui influence comment arriver à la page web. Il est possible de le faire par ports mais il faudra changer beaucoup de lignes de configurations.
+Il faut faire attention pour le virtual hosting. Dans cette configuration, elle est fait par nom. Donc c’est le nom qui influence comment arriver à la page web. Il est possible de le faire par ports mais il faudra changer beaucoup de lignes de configurations. Il est important que le `ServerName` soit différent pour chacun.
 
 Enfin il faudra activer le lien entre le serveur apache et le fichier de configuration avec `RUN a2ensite <fichier de configuration(fichier.conf)>`.
 
+* Configurer le serveur
 
+Pour toutes configurations du serveur, il faut modifier le fichier `apache2.conf`. 
+
+Ensuite il faut le copier dans la configuration de l'image. Cette étape ce fait dans Docker file en inscrivant `COPY ./config/apache2.conf /etc/apache2/`. Ce qui permet à votre image d'être modifié de façon permanente.
 
 
 
