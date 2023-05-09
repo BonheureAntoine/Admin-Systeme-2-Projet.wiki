@@ -85,4 +85,20 @@ Comme son nom l'indique une mauvaise configuration de database est une porte ouv
 ```
 ## Solution possible
 
+1. Mettre en place un échange crypté entre client et web service (HTTPS).
+
+2. Désactiver le support HTTP TRACE (HTPP requests/responses) sur les serveurs web et supprimer la prise en charge de HTTP TRACE sur les serveurs web.
+
+3. Mise en place d'un mécanisme de contrôle d'accès correcte.
+
+4. Mettre les informations dans un flux de données empêchant les pirates de contourner la sécurité.
+
+5. Mettre à jour régulièrement le logiciel
+
+6. Configurer correctement le serveur et la database.
+
+7. Mise en place d'un serveur miroir qui prendrais le relais si un attaque rendais le serveur inaccessible.
+
+8. Mise en place d'un serveur tampon qui filtrerais les entrées afin de différentié un client humain d'un zombie.
+
 ## Solution mise en place
