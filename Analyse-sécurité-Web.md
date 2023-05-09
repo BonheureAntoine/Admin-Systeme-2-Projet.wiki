@@ -36,6 +36,14 @@ Le contrôle d'accès sert à gérer l'accès à certains contenus en fonction d
 
 C'est une attaque visant à écouter un échange entre un client et un fournisseur, si cet échange n'est pas crypté il est possible d'usurper l'identité du client ou vole les informations envoyées et reçues.
 
+5. Cross Site Request Forgery :
+
+L'attaque vise à faire en sorte que le navigateur de l'utilisateur envoie des requêtes modifiées au site cible avec les cookies ou identifiants de l'utilisateur ce qui permettrai de changer des éléments du site avec les permissions de l'utilisateur.
+
+6. HTTPS non configurer:
+
+Le protocole HTTP envoie les données en clair sur le réseau, et donc n'importe quel dispositif entre l'utilisateur et le serveur web peut voir les requêtes qui y sont envoyées et les modifier. Il est donc important de le configurer.
+
 ## Solution possible
 
 ## Solution mise en place
