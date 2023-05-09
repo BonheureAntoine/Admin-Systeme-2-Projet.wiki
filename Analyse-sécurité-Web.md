@@ -6,15 +6,15 @@
 
   Il en existe plusieurs sortes :
 
-  1.1 La surcharge de la structure des documents
+   1.1 La surcharge de la structure des documents
 
   `Elle s'effectue en créant une arborescence infinie ou en créant des valeurs incorrectes.`
 
-  1.2 La surcharge de la taille du document
+   1.2 La surcharge de la taille du document
 
   `Elle s'effectue en provoquant une consommation de mémoire trop importante.`
 
-  1.3 La replay attack (La plus connue)
+   1.3 La replay attack (La plus connue)
 
   ```
   Elle s'effectue à l'aide d'envoi de requêtes à répétition dans de petits intervalles de temps ce qui peut mener à une surcharge du service
@@ -48,13 +48,13 @@ Le protocole HTTP envoie les données en clair sur le réseau, et donc n'importe
 
 Comme son nom l'indique une mauvaise configuration de database est une porte ouverte à énormément d'attaque. Lors de la configuration il faut faire attention au point suivant :
 
- 7.1 Database exposée :
+  7.1 Database exposée :
 
  ```
  Si la Database est disponible directement depuis le réseau externe (exemple le port 3306 est ouvert), une personne malintentionnée aura une plus grande 
  surface d'attaque, et ce sera donc plus compliqué pour nous d'assurer la sécurité d'une base de données.
  ```
- 7.2 L'Utilisateur root sur la Database:
+  7.2 L'Utilisateur root sur la Database:
 
  ```
  Si un pirate arrive à avoir accès avec la DB et que l'utilisateur root n'est pas correctement configurer , pire possède les paramètres par  
@@ -62,7 +62,7 @@ Comme son nom l'indique une mauvaise configuration de database est une porte ouv
  désire de la database. Il est important de noté que tout les utilisateurs doivent être correctement configurer car toute utilisateur pouvant agir 
  sur la database est une porte ouverte sur celle-ci.
 ```
- 7.3 Stockage des credentials :
+  7.3 Stockage des credentials :
 
  ```
  Si les données de notre base de données venaient à être compromises, l'attaquant aura accès aux mots de passe stockés des utilisateurs.
@@ -72,7 +72,7 @@ Comme son nom l'indique une mauvaise configuration de database est une porte ouv
 
  Lorsque riens n'est mis en œuvre les configurations sont faites conservés par défaut .Une configuration par défaut est faible et facilement exploitable car toute les informations sont connue.
 
- 8.1 Exemple de mauvaise configuration:
+  8.1 Exemple de mauvaise configuration:
  
 ```
   8.1.1 Débogage activé.
