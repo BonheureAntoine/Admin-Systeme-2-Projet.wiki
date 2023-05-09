@@ -248,7 +248,7 @@ Lorsque la configuration du fichier du Virtual Host est terminé, il faut dès l
 
 qui permet d'activer le lien de la configuration entre le fichier du Virtual Host et le serveur Apache. Ensuite il sera possible de voir si le site a bien été activé en listant les fichiers dans le dossier sites-enabled :
 
-`ls -l /etc/apache2/sites-enabled`
+* `ls -l /etc/apache2/sites-enabled`
 
 Cette procédure permet que le site soit configurer de manière permanente.
 
