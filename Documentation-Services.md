@@ -172,27 +172,35 @@ Servername utilisé | <ul><li> www.m2-2.ephec-ti.be</li><li>b2b.m2-2.ephec-ti.be
 
 ###Fichiers et dossiers de configuration
 * /etc/apache2/apache2.conf
+
 Fichier qui contient la configuration globale d'apache2.
 
 * /etc/apache2/sites-available
+
 Dossier qui contient l'ensemble des configurations des différents Virtual Hosts des sites.
 
 * /etc/apache2/sites-enabled
+
 Dossier qui liste les configurations des différents Virtuals Hosts activés par des liens symboliques vers ces configurations.
 
 * /etc/apache2/ports.conf
+
 Fichier qui contient les instructions qui déterminent les ports TCP sur lesquels apache2 va écouter.
 
 * /etc/apache2/mods-available
+
 Dossier qui liste les modules qui sont disponibles pour la configuration globale d'apache.
 
 * /etc/apache2/mods-enabled
+
 Dossier qui liste les modules qui ont été activés avec les liens symboliques vers les modules activés.
 
 * /etc/apache2/conf-available
+
 Dossier qui contient les configurations des autres services disponibles.
 
 * /etc/apache2/conf-enabled
+
 Dossier qui liste les configurations des autres services disponibles par des liens symboliques vers leurs configurations.
 
 
