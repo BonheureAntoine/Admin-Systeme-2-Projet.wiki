@@ -16,13 +16,13 @@ Il en existe plusieurs sortes :
 
 1.3 La replay attack (La plus connue)
 
-```
+`
  Elle s'effectue à l'aide d'envoi de requêtes à répétition dans de petits intervalles de temps ce qui peut mener à une surcharge du service
 
      1.3.1 Lorsque l'attaque survient d'une seule machine elle s'appelle DOS
 
      1.3.2 Lorsque l'attaque survient, de nombreuses machines dites "zombies" on l'appel DDOS
-```
+`
 
 ## Solution possible
 
