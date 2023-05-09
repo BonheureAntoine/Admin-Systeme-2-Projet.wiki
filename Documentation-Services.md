@@ -268,7 +268,7 @@ www.m2-2.ephec-ti.be. A 4.175.208.191;
 b2b.m2-2.ephec-ti.be. A 4.175.208.191;
 ```
 
-Ce qui donnera  => [nomdedomaine].l2-5.ephec-ti.be
+Ce qui donnera  => [nomdedomaine].m2-2.ephec-ti.be
 
 _____
 
