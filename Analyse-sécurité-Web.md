@@ -44,6 +44,32 @@ L'attaque vise à faire en sorte que le navigateur de l'utilisateur envoie des r
 
 Le protocole HTTP envoie les données en clair sur le réseau, et donc n'importe quel dispositif entre l'utilisateur et le serveur web peut voir les requêtes qui y sont envoyées et les modifier. Il est donc important de le configurer.
 
+7. Mauvaise Configuration Database :
+
+Comme son nom l'indique une mauvaise configuration de database est une porte ouverte à énormément d'attaque. Lors de la configuration il faut faire attention au point suivant :
+
+ 7.1 Database exposée :
+
+ ```
+ Si la Database est disponible directement depuis le réseau externe (exemple le port 3306 est ouvert), une personne malintentionnée aura une plus grande 
+ surface d'attaque, et ce sera donc plus compliqué pour nous d'assurer la sécurité d'une base de données.
+ ```
+ 7.2 L'Utilisateur root sur la Database:
+
+ ```
+ Si un pirate arrive à avoir accès avec la DB et que l'utilisateur root n'est pas correctement configurer , pire possède les paramètres par  
+ défaut(facilement trouvable en ligne), il aura accès aux permissions de l'administrateur de la DB qu'un site utilise et donc faire ce qu'il 
+ désire de la database. Il est important de noté que tout les utilisateurs doivent être correctement configurer car toute utilisateur pouvant agir 
+ sur la database est une porte ouverte sur celle-ci.
+```
+ 7.3 Stockage des credentials :
+
+ ```
+ Si les données de notre base de données venaient à être compromises, l'attaquant aura accès aux mots de passe stockés des utilisateurs.
+ Il est donc important d'au minimum hasher les passwords afin que si visible ils sont , ils ne soient pas compréhensible.
+ ```
+
+
 ## Solution possible
 
 ## Solution mise en place
