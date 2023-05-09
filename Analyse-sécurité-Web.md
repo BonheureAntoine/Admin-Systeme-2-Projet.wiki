@@ -24,6 +24,18 @@
      1.3.2 Lorsque l'attaque survient, de nombreuses machines dites "zombies" on l'appel DDOS
   ```
 
+2. SQL Injections :
+
+C'est une attaque visant à s'approprier les codes du site web d'une victime. Le but étant d'injecter une version modifiée du code SQL dans le flux de données de la cible. Ils n'ont pas accès directement à la base de données cependant ils peuvent faire des requêtes sur le serveur web et ce serveur va donc faire des requêtes à la base de données ce qui leur permet de récupérer , altérer... la base de données sans besoin de connexion dessus.
+
+3. Contrôle d'accès cassé :
+
+Le contrôle d'accès sert à gérer l'accès à certains contenus en fonction de l'utilité. Si il n'est pas mis en place, cela peut entrainer des failles de sécurité que les attaquants pourraient exploiter.
+
+4. Vol des sessions :
+
+C'est une attaque visant à écouter un échange entre un client et un fournisseur, si cet échange n'est pas crypté il est possible d'usurper l'identité du client ou vole les informations envoyées et reçues.
+
 ## Solution possible
 
 ## Solution mise en place
