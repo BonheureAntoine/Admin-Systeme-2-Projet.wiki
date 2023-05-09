@@ -250,7 +250,7 @@ qui permet d'activer le lien de la configuration entre le fichier du Virtual Hos
 
 * `ls -l /etc/apache2/sites-enabled`
 
-Cette procédure permet que le site soit configurer de manière permanente.
+Cette procédure permet que le site soit configurer de manière permanente avec le cloud.
 
 ##### Partie DNS
 
