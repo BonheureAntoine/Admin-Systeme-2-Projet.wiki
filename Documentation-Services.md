@@ -254,7 +254,7 @@ Cette procédure permet que le site soit configurer de manière permanente avec 
 
 ##### Partie DNS
 
-Ensuite lorsque le virtual host du nouveau site web a été créé et que sa configuration est terminée, il faut le rajouter dans le fichier de zone du SOA externe ou interne selon l'accessibilité souhaitée. Il faut donc préciser l'adresse IP sur laquelle le site web est hébergé et lui attribuer un nom de domaine pour pouvoir le retrouver et le différencier des autres sites hébergés sur le même serveur.
+Ensuite lorsque le virtual host du nouveau site web a été créé et que sa configuration est terminée, il faut le rajouter dans le fichier de zone du SOA externe ou interne selon l'accessibilité souhaitée. Il faut donc préciser l'adresse IP sur laquelle le site web est hébergé et lui attribuer un nom de domaine pour pouvoir le retrouver et le différencier des autres sites hébergés sur le même serveur. [Documentation DNS](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/wiki/Documentation-Services#dns)
 
 exemple dans le SOA externe :
 
