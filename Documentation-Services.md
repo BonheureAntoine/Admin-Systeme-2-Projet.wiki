@@ -170,7 +170,7 @@ Ports | 80 (443 pour la sécurisation)
 Logs | Création des dossiers pour une référence des erreurs
 Servername utilisé | <ul><li> www.m2-2.ephec-ti.be</li><li>b2b.m2-2.ephec-ti.be </li><li>intranet.woodytoys.lab</li></ul>
 
-###Fichiers et dossiers de configuration
+### Fichiers et dossiers de configuration
 * /etc/apache2/apache2.conf
 
 Fichier qui contient la configuration globale d'apache2.
@@ -203,6 +203,8 @@ Dossier qui contient les configurations des autres services disponibles.
 
 Dossier qui liste les configurations des autres services disponibles par des liens symboliques vers leurs configurations.
 
+
+### Procédures
 
 * Ajouter un site
 
