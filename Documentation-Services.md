@@ -254,9 +254,33 @@ Cette procédure permet que le site soit configurer de manière permanente avec 
 
 ##### Partie DNS
 
+Ensuite lorsque le virtual host du nouveau site web a été créé et que sa configuration est terminée, il faut le rajouter dans le fichier de zone du SOA externe ou interne selon l'accessibilité souhaitée. Il faut donc préciser l'adresse IP sur laquelle le site web est hébergé et lui attribuer un nom de domaine pour pouvoir le retrouver et le différencier des autres sites hébergés sur le même serveur.
 
+exemple dans le SOA externe :
 
+```
+m2-2.ephec-ti.be. NS ns;
 
+ns A 137.117.155.227;
+
+[nomdedomaine] A [adresse IP du serveur hébergeant le site];
+www.m2-2.ephec-ti.be. A 4.175.208.191;
+b2b.m2-2.ephec-ti.be. A 4.175.208.191;
+```
+
+Ce qui donnera  => [nomdedomaine].l2-5.ephec-ti.be
+
+_____
+
+Ressource records utilisés :
+
+@ => Raccourci du nom de domaine utilisé pour l'origine/root ($ORIGIN [nom de domaine])
+
+NS => Nom du serveur autoritaire pour le domaine.
+
+A => Attribution de l'adresse ipv4.
+
+____
 
 #### Configurer le serveur
 
