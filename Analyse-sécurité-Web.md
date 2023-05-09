@@ -68,8 +68,21 @@ Comme son nom l'indique une mauvaise configuration de database est une porte ouv
  Si les données de notre base de données venaient à être compromises, l'attaquant aura accès aux mots de passe stockés des utilisateurs.
  Il est donc important d'au minimum hasher les passwords afin que si visible ils sont , ils ne soient pas compréhensible.
  ```
+8. Mauvaises configurations de sécurité :
 
+ Lorsque riens n'est mis en œuvre les configurations sont faites conservés par défaut .Une configuration par défaut est faible et facilement exploitable car toute les informations sont connue.
 
+ 5.1 Exemple de mauvaise configuration:
+ 
+```
+  5.1.1 Débogage activé.
+
+  5.1.2 Autorisations de dossier incorrectes.
+
+  5.1.3Utilisation de comptes ou de mots de passe par défaut.
+
+  5.1.4 Pages de configuration / configuration activées.
+```
 ## Solution possible
 
 ## Solution mise en place
