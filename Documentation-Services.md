@@ -292,4 +292,137 @@ Ensuite il faut le copier dans la configuration de l'image. Cette étape ce fait
 
 # Mail
 
+## Dossiers et fichier de configuration
 
+### Composition des fichiers
+
+Arborescence du dossier ./Woodytoys/public/mail:
+
+```
+./Woodytoys/public/mail
+		      ├── Dockerfile
+		      ├── dovecot.conf
+		      └── main.cf
+```
+
+Le Dockerfile est composé comme ceci:
+
+```
+FROM ubuntu:latest
+
+MAINTAINER Alassane Wone <a.wone@students.ephec.be>
+
+#installation de Postfix et Dovecot
+RUN apt-get update && apt-get install -y postfix dovecot-imapd dovecot-pop3d dovecot-core
+
+#emplacement du fichier de configuration de Postfix
+COPY main.cf /etc/postfix/
+
+#emplacement du fichier de configuration de Dovecot
+COPY dovecot.conf /etc/dovecot/
+
+#package de testes
+RUN apt-get install -y nmap net-tools telnet
+
+#port SMTPS
+EXPOSE 587/tcp  
+
+#port Imap sécurisé
+EXPOSE 993/tcp
+
+RUN postfix start
+RUN service dovecot start
+```
+
+Le fichier de configuration postfix est composé comme ceci:
+
+```
+# See /usr/share/postfix/main.cf.dist for a commented, more complete version
+
+# Debian specific:  Specifying a file name will cause the first
+# line of that file to be used as the name.  The Debian default
+# is /etc/mailname.
+#myorigin = /etc/mailname
+
+biff = no
+
+# appending .domain is the MUA's job.
+append_dot_mydomain = no
+
+# Uncomment the next line to generate "delayed mail" warnings
+#delay_warning_time = 4h
+
+readme_directory = no
+
+# See http://www.postfix.org/COMPATIBILITY_README.html -- default to 3.6 on
+# fresh installs.
+compatibility_level = 3.6
+
+# Define server identity
+myhostname = Mail.woodytoys.test
+mydomain = woodytoys.test
+
+# Outgoing mail must use this as source address domain
+myorigin = $mydomain
+# Accepting local mail delivery for those destinations
+mydestination = $myhostname localhost.$mydomain localhost $mydomain
+
+smtpd_banner = $myhostname ESMTP $mail_name
+
+# Network from which we accept smtp connexions
+mynetworks = 127.0.0.0/8 [::ffff:127.0.0.0]/104 [::1]/128 10.10.0.192/28 0.0.0.0/0 
+smtpd_relay_restrictions = permit_mynetworks,reject
+
+#Log configuration
+maillog_file=/var/log/postfix.log
+debug_peer_level = 5
+
+inet_protocols = all
+
+alias_maps = hash:/etc/aliases
+alias_database = hash:/etc/aliases
+
+```
+
+Le fichier de configuration dovecot est composé comme ceci:
+
+```
+protocols = pop3 imap
+
+#Utilisation des utilisateurs systemes et des shadow password
+passdb {
+  driver = shadow
+}
+userdb {
+  driver = passwd
+}
+
+#Indiquer a dovecot ou sendmail stocke les mails et ou  il peut creer ses INBOX
+mail_location = mbox:~/mail:INBOX=/var/mail/%u
+
+#Pas de ssl par facilit dans le cadre du TP
+ssl=no
+disable_plaintext_auth = no
+
+#Configuration des logs : On veut un maximum d'information
+log_path=/var/log/dovecot.log
+auth_verbose = yes
+auth_verbose_passwords = yes
+auth_debug = yes
+auth_debug_passwords = yes
+mail_debug = yes
+```
+
+###Emplacement desfichiers
+
+Il est à spécifier dans le **Dockerfile** l'emplacement des fichiers de configuration. Actuellement, les fichiers sont situés:
+
+Postfix (main.cf --> /etc/postfix/)
+
+Dovecot (dovecot.conf --> /etc/dovecot/)
+
+Les fichiers de configuration indiquent l'emplacement de leur fichier de log respectifs:
+
+log postfix (maillog_file=/var/log/postfix.log)
+
+log dovecot (log_path=/var/log/dovecot.log)
