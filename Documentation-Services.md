@@ -426,3 +426,19 @@ Les fichiers de configuration indiquent l'emplacement de leur fichier de log res
 * log postfix (maillog_file=/var/log/postfix.log)
 
 * log dovecot (log_path=/var/log/dovecot.log)
+
+Le fichier de configuration dovecot permet aussi de choisir l'emplacement de la boite mail des utilisateurs:
+
+* mail_location = mbox:~/mail:INBOX=/var/mail/%u
+
+Il ne faut pas oublier de modifier le fichier de zone pour correspondre au services mis en place. Dans notre cas, il faut ajouter ces lignes:
+
+```
+mail.m2-2.ephec-ti.be. A <ip public>;
+
+m2-2.ephec-ti.be. MX 10 mail.m2-2.ephec-ti.be.
+```
+
+## Mise à jour
+
+En cas de modification des services ou des paramètres de nos fichiers, se référer à la section Mise à jour plus haut.
