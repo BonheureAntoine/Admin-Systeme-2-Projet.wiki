@@ -443,6 +443,12 @@ m2-2.ephec-ti.be. MX 10 mail.m2-2.ephec-ti.be.
 
 En cas de modification des services ou des paramètres de nos fichiers, se référer à la section Mise à jour plus haut.
 
+## Ajout d'utilisateurs
+
+Un moyen d'ajouter des utilisateurs à notre service mail est de créer des users dans nos conteneurs mais ce n'est pas une méthode viable car si le conteneur est redémarré, touts les users et leurs mails seront perdu. Il est possible de créer un lien avec une base de donnée pour que les mails et les adresses mails soient stockés en sécurité et sans risque de perte d'information.
+
+(pas encore mis en place)
+
 ## Troubleshooting et erreurs possibles
 
 ### Mon conteneur se lance mais ne reste pas ouvert/considère que les services on fini de se lancer:
