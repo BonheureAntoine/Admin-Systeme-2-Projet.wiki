@@ -413,16 +413,16 @@ auth_debug_passwords = yes
 mail_debug = yes
 ```
 
-###Emplacement desfichiers
+### Emplacement desfichiers
 
 Il est à spécifier dans le **Dockerfile** l'emplacement des fichiers de configuration. Actuellement, les fichiers sont situés:
 
-Postfix (main.cf --> /etc/postfix/)
+* Postfix (main.cf --> /etc/postfix/)
 
-Dovecot (dovecot.conf --> /etc/dovecot/)
+* Dovecot (dovecot.conf --> /etc/dovecot/)
 
 Les fichiers de configuration indiquent l'emplacement de leur fichier de log respectifs:
 
-log postfix (maillog_file=/var/log/postfix.log)
+* log postfix (maillog_file=/var/log/postfix.log)
 
-log dovecot (log_path=/var/log/dovecot.log)
+* log dovecot (log_path=/var/log/dovecot.log)
