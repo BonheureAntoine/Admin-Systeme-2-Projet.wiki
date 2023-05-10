@@ -389,7 +389,7 @@ Le fichier de configuration dovecot est composé comme ceci:
 ```
 protocols = pop3 imap
 
-#Utilisation des utilisateurs systemes et des shadow password
+#Utilisation des utilisateurs systèmes et des shadow password
 passdb {
   driver = shadow
 }
@@ -397,10 +397,10 @@ userdb {
   driver = passwd
 }
 
-#Indiquer a dovecot ou sendmail stocke les mails et ou  il peut creer ses INBOX
+#Indiquer a dovecot ou sendmail stocke les mails et ou  il peut créer ses INBOX
 mail_location = mbox:~/mail:INBOX=/var/mail/%u
 
-#Pas de ssl par facilit dans le cadre du TP
+#Pas de ssl par faciliter dans le cadre du TP
 ssl=no
 disable_plaintext_auth = no
 
@@ -413,7 +413,7 @@ auth_debug_passwords = yes
 mail_debug = yes
 ```
 
-### Emplacement desfichiers
+### Emplacement des fichiers
 
 Il est à spécifier dans le **Dockerfile** l'emplacement des fichiers de configuration. Actuellement, les fichiers sont situés:
 
@@ -442,3 +442,21 @@ m2-2.ephec-ti.be. MX 10 mail.m2-2.ephec-ti.be.
 ## Mise à jour
 
 En cas de modification des services ou des paramètres de nos fichiers, se référer à la section Mise à jour plus haut.
+
+## Troubleshooting et erreurs possibles
+
+### Mon conteneur se lance mais ne reste pas ouvert/considère que les services on fini de se lancer:
+
+* utiliser la commande ```CMD /usr/sbin/postfix start && /usr/sbin/dovecot -F``` dans le Dockerfile pour lancer nos service peut suffire.
+
+* lancer le le conteneur en utilisant la commande ```command: tail -F anything``` pour que ce dernier cherche un fichier en permanence sans le trouver,  et donc reste ouvert (peu otpimisé).
+
+### Mes services postfix et dovecot ne se lance pas tout seuls au lancement de mon conteneur:
+
+* Une image postfix et dovecot est disponible et optimisée pour ces cas particuliers.
+
+* Implémenter son conteneur dans le cloud peut résoudre ce soucis qui ne se règle pas forcement en local.
+
+### Tous semble correcte mais il n'y a pas déchange avec l'extérieur et rien de particulier dans les logs:
+
+* s'assurer que les port vers l'extérieurs de notre réseaux virtuelle soit ouverts.
