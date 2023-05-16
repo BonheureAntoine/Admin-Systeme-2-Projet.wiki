@@ -28,6 +28,14 @@ Le DNS tunneling est une technique qui permet de faire passer des petites quanti
 
 L'attaque DDOS ou attaque de déni de service distribué est une attaque qui vise a rendre un service inaccessible en l'inondant de requête.  Le terme distribué vient du fait que ces attaques proviennent d'un réseau de machine "zombie" toute controlé par un même attaquant. Cela rend la tache de bloquer ces attaquers plus difficile en empechant de tout simplement bloquer l'adresse ip d'où provient l'attaque.
 
+## Tableau de résumé
+
+
+
+# Contre mesures
+
+# Résumer
+
 # Source 
 
 Security, P. (2022) Qu’est-ce qu’une attaque man-in-the-middle (MITM) ?, Panda Security Mediacenter. Available at: https://www.pandasecurity.com/fr/mediacenter/securite/attaque-man-in-the-middle/ (Accessed: 14 May 2023). 
