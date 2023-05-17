@@ -35,6 +35,14 @@ L'attaque DDOS ou attaque de déni de service distribué est une attaque qui vis
 # Contre mesures
 
 # Résumer
+<html>
+<body>
+<!--StartFragment-->
+
+Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
+-- | -- | -- | -- | --
+Spam/phishing | Forte | Moyen | Important | anti-spam
+
 
 # Source 
 
