@@ -28,20 +28,18 @@ Le DNS tunneling est une technique qui permet de faire passer des petites quanti
 
 L'attaque DDOS ou attaque de déni de service distribué est une attaque qui vise a rendre un service inaccessible en l'inondant de requête.  Le terme distribué vient du fait que ces attaques proviennent d'un réseau de machine "zombie" toute controlé par un même attaquant. Cela rend la tache de bloquer ces attaquers plus difficile en empechant de tout simplement bloquer l'adresse ip d'où provient l'attaque.
 
-## Tableau de résumé
-
-
-
 # Contre mesures
 
+## DNSSec
+
 # Résumer
-<html>
-<body>
-<!--StartFragment-->
 
 Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
 -- | -- | -- | -- | --
-Spam/phishing | Forte | Moyen | Important | anti-spam
+Cache poisoning | Forte | Important| | dnssec
+Tunneling | Moyen | Fort | Important | dnssec
+MITM | Forte | Fort | Important | dnssec
+DDOS | Forte | Fort | Important | dnssec
 
 
 # Source 
