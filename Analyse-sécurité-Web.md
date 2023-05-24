@@ -102,3 +102,58 @@ Comme son nom l'indique une mauvaise configuration de database est une porte ouv
 8. Mise en place d'un serveur tampon qui filtrerais les entrées afin de différentié un client humain d'un zombie.
 
 ## Solution mise en place
+
+1. Mise en place de l' https
+
+Le HTTPS a pour but d'empêcher l'interception de communications entre notre site et nos utilisateurs. Afin que la lecture des échanges soit impossible et que les données interceptés ne peuvent être utilisé de façon malveillante. 
+
+Le HTTPS est indispensable. Il est une barrière très efficace mais pour plus d'efficacité, il faut regénérer un certificat assez régulièrement pour un sécurité plus accru. Le certificat active le "HTTPS" afin d'assurer une connexion sécurisé entre le server web et le navigateur.
+
+Pour ce faire, on a utilisé un site qui est un gestionnaire de certificats et un vérificateur du domaine utilisé. Le certificat a été mis en place pour le domaine "m2-2.ephec-ti.be" mais attention pas pour ces sous-domaine qui est le b2b et le www. Donc la connexion se fait en https mais on voit bien qu'elle est non sécurisé pour les sous-domaines.
+
+Tout d'abord on doit vérifier le domaine "m2-é.ephec-ti.be" pour se faire on a utilisé la vérification par DNS. Dans le fichier de zone du SOA public il faut rajouter une ligne spécifique a la confirmation. ( Les numéros change à chaque demande de confirmation)
+
+```
+<numéro spécifique a la confirmation> 3600 IN CNAME <numéro spécifique à la confirmation>
+```
+
+Ensuite dès que la confirmation est effectué, il faut télécharger les fichiers qui sont des certificat authentification et des clés privées. Il faut les copier dans l'image pour qu'elles soit accessible pour le virtual hosting.
+
+Ces fichiers se trouve dans un dossier à part pour par les rendre public. Exemple ne pas les mettre à la vue de tous sur github.
+
+Dans le docker file:
+```
+# Copier les fichiers dans l'images
+COPY ./ssl/www/ca_bundle.crt /etc/ssl/ca_bundle.crt
+COPY ./ssl/www/certificate.crt /etc/ssl/certificate.crt
+COPY ./ssl/www/private.key /etc/ssl/private.key
+
+# Initialiser le ssl dans l'image
+RUN a2enmod ssl
+```
+
+Enfin dans le Virtual host de chacun des sous-domaines (b2b et www), il faut ajouter les certificats. 
+
+```
+SSLEngine on
+SSLCertificateFile       /etc/ssl/certificate.crt
+SSLCertificateKeyFile    /etc/ssl/private.key
+SSLCertificateChainFile  /etc/ssl/ca_bundle.crt
+```
+2. Isolation de la base de données
+
+La base de données se trouve dans un autre sous-réseaux que la DMZ et la Trusted zone ce qui permet une plus grande sécurité du réseau.
+
+Pour encore plus isoler la base de données nous avons créé des variables d'environnements pour que les mots de passes sensibles ne sont pas à la vue de tous. Ces mots de passe sont accessibles aux personnes qui pont la permission sur le cloud.
+
+![image](https://github.com/BonheureAntoine/Admin-Systeme-2-Projet/assets/114523210/62fb5914-25c8-4d47-b9cc-a837477b7163)
+
+De plus les permissions donner au niveau du site sont des permissions spécifiques aux demandes. Exemples ici au dessus on peut voir des variables d'environnements pour un lecture de la base de données et non une modification. 
+
+3. Mise en place du Firewall sur le cloud
+
+La mise en place du Firewall sur le cloud est un ajout de sécurité pour l'accès au site web. Seul les ports spécifique sont ouverts donc ici le 443 pour la communication entre le serveur web et les clients.
+
+
+
+
